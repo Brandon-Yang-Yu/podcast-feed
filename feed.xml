@@ -32,6 +32,102 @@
 
     
     <item>
+      <title>DeepMind 说推理投入加多分数会掉，评测开始测品味</title>
+      <description>这个判断来自 Latent Space 对 DeepMind 的采访。另外聊了 swyx 用 Gemini Neon 调性能、OpenAI 的 computer use、Thariq 的 Agents.md、Box 财报和 Amazon。
+
+本期内容
+
+1. swyx 用 Gemini Neon 两个 prompt 做性能优化（Swyx · X）
+   能自己从定位干到修复是新的，界面操作还得回 Codex
+   https://x.com/swyx/status/2127851987467444559
+
+2. swyx 列出应用变慢的八种模式（Swyx · X）
+   多模态输入上传时就抽成文字，别每次生成重复付钱
+   https://x.com/swyx/status/2127886875285463080
+
+3. Peter Yang：OpenAI 的浏览器操作仍然最强（Peter Yang · X）
+   网页操作没有统一判分，能训好说明环境下了重功夫
+   https://x.com/petergyang/status/2127991805526634948
+
+4. Peter Yang：处境最差的实验室几周就轮换（Peter Yang · X）
+   别跟一家绑死，工作流要能随时换模型
+   https://x.com/petergyang/status/2127875894249480476
+
+5. Thariq 的 Agents.md 只写理念和核心想法（Thariq · X）
+   理念和硬规矩都要写，比例在往理念那边挪
+   https://x.com/trq212/status/2127804892097994848
+
+6. Box Q3 收入 3.33 亿美元，押注企业非结构化数据（Aaron Levie · X）
+   agent 访问权限要重新设计，一百倍是口号
+   https://x.com/levie/status/2127974157589860732
+
+7. Amjad Masad：Amazon 最像中国公司，做开放权重合理（Amjad Masad · X）
+   卖云的公司让模型越便宜越普及，推理就越多
+   https://x.com/amasad/status/2127942418897191188
+
+8. DeepMind 谈 Frontier Code、时间限制和 eval（Melvin Johnson、Omar Sanseviero · 播客）
+   评测开始看能不能合并、限时能不能解，想太多会掉分
+   https://www.youtube.com/watch?v=RxhG9QCs7bI
+
+9. 十万 Google 工程师在 Antigravity 里试新模型（Melvin Johnson、Omar Sanseviero · 播客）
+   内部反馈量没法复制，但训练绑定自家 harness 要自己测
+   https://www.youtube.com/watch?v=RxhG9QCs7bI
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Wed, 02 Dec 2026 07:06:52 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-02-180648.mp3"
+                 length="11148269"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-02-180648.mp3</guid>
+      <itunes:duration>11:36</itunes:duration>
+      <itunes:summary>这个判断来自 Latent Space 对 DeepMind 的采访。另外聊了 swyx 用 Gemini Neon 调性能、OpenAI 的 computer use、Thariq 的 Agents.md、Box 财报和 Amazon。
+
+本期内容
+
+1. swyx 用 Gemini Neon 两个 prompt 做性能优化（Swyx · X）
+   能自己从定位干到修复是新的，界面操作还得回 Codex
+   https://x.com/swyx/status/2127851987467444559
+
+2. swyx 列出应用变慢的八种模式（Swyx · X）
+   多模态输入上传时就抽成文字，别每次生成重复付钱
+   https://x.com/swyx/status/2127886875285463080
+
+3. Peter Yang：OpenAI 的浏览器操作仍然最强（Peter Yang · X）
+   网页操作没有统一判分，能训好说明环境下了重功夫
+   https://x.com/petergyang/status/2127991805526634948
+
+4. Peter Yang：处境最差的实验室几周就轮换（Peter Yang · X）
+   别跟一家绑死，工作流要能随时换模型
+   https://x.com/petergyang/status/2127875894249480476
+
+5. Thariq 的 Agents.md 只写理念和核心想法（Thariq · X）
+   理念和硬规矩都要写，比例在往理念那边挪
+   https://x.com/trq212/status/2127804892097994848
+
+6. Box Q3 收入 3.33 亿美元，押注企业非结构化数据（Aaron Levie · X）
+   agent 访问权限要重新设计，一百倍是口号
+   https://x.com/levie/status/2127974157589860732
+
+7. Amjad Masad：Amazon 最像中国公司，做开放权重合理（Amjad Masad · X）
+   卖云的公司让模型越便宜越普及，推理就越多
+   https://x.com/amasad/status/2127942418897191188
+
+8. DeepMind 谈 Frontier Code、时间限制和 eval（Melvin Johnson、Omar Sanseviero · 播客）
+   评测开始看能不能合并、限时能不能解，想太多会掉分
+   https://www.youtube.com/watch?v=RxhG9QCs7bI
+
+9. 十万 Google 工程师在 Antigravity 里试新模型（Melvin Johnson、Omar Sanseviero · 播客）
+   内部反馈量没法复制，但训练绑定自家 harness 要自己测
+   https://www.youtube.com/watch?v=RxhG9QCs7bI
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>错误率降百倍，小鼠连接图成本从八十亿降到八千万</title>
       <description>这个判断来自 Latent Space 采访 Viren Jain 那期。另外聊了 Altman 提议给超级智能封顶、Claude Projects 并行拆活、Codex cloud、Cursor 改名、内容要写给 agent 读。
 
@@ -2521,70 +2617,6 @@
 5. OpenAI Codex 团队公布用户数字和套餐命名（Thibault Sottiaux · X）
    2500万成色不明，20X 命名混乱说明套餐定价还没想清楚
    https://x.com/thsottiaux/status/2094252447271366730
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>Agent 的瓶颈在跑命令，不在模型笨不笨</title>
-      <description>源自 Rauch 讲 fx 的推文。另聊 AI 接管预测、模型涨价、产品同质化，及 Hodak 讲视网膜芯片与脑机对齐。
-
-本期内容
-
-1. Greenblatt 预测 AI 或在 2029 年接管（Matt Turck · X）
-   RSI 现在实际做的是模型帮写训练代码，离接管还差自主目标、执行能力这几步
-   https://x.com/mattturck/status/2093794720510062617
-
-2. Rauch 发布 agent 工具 fx 0.0.7（Guillermo Rauch · X）
-   agent 真正的坑是跑命令这种脏活会卡住会乱输出，不是模型笨不笨
-   https://x.com/rauchg/status/2093736865191076318
-
-3. Nikunj 预测模型厂商价格战后会涨价（Nikunj Kothari · X）
-   补贴撑不住真实推理成本，涨价是迟早的事，但涨价对做 harness 的公司未必是好事
-   https://x.com/nikunj/status/2093860971781746776
-
-4. Zara Zhang 说 AI 产品越来越像（Zara Zhang · X）
-   差异都在 prompt 和界面这层，谁能拿到用户数据谁才有真正的机会
-   https://x.com/zarazhangrui/status/2093944988262371465
-
-5. No Priors 对谈 Max Hodak 讲视网膜芯片（Max Hodak · 播客）
-   Prima 已经能让病人读书，AI 模型和大脑表示方式趋同这条线更值得盯着
-   https://www.youtube.com/@NoPriorsPodcast
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Sun, 30 Aug 2026 08:09:15 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-08-30-180912.mp3"
-                 length="8746257"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-08-30-180912.mp3</guid>
-      <itunes:duration>9:06</itunes:duration>
-      <itunes:summary>源自 Rauch 讲 fx 的推文。另聊 AI 接管预测、模型涨价、产品同质化，及 Hodak 讲视网膜芯片与脑机对齐。
-
-本期内容
-
-1. Greenblatt 预测 AI 或在 2029 年接管（Matt Turck · X）
-   RSI 现在实际做的是模型帮写训练代码，离接管还差自主目标、执行能力这几步
-   https://x.com/mattturck/status/2093794720510062617
-
-2. Rauch 发布 agent 工具 fx 0.0.7（Guillermo Rauch · X）
-   agent 真正的坑是跑命令这种脏活会卡住会乱输出，不是模型笨不笨
-   https://x.com/rauchg/status/2093736865191076318
-
-3. Nikunj 预测模型厂商价格战后会涨价（Nikunj Kothari · X）
-   补贴撑不住真实推理成本，涨价是迟早的事，但涨价对做 harness 的公司未必是好事
-   https://x.com/nikunj/status/2093860971781746776
-
-4. Zara Zhang 说 AI 产品越来越像（Zara Zhang · X）
-   差异都在 prompt 和界面这层，谁能拿到用户数据谁才有真正的机会
-   https://x.com/zarazhangrui/status/2093944988262371465
-
-5. No Priors 对谈 Max Hodak 讲视网膜芯片（Max Hodak · 播客）
-   Prima 已经能让病人读书，AI 模型和大脑表示方式趋同这条线更值得盯着
-   https://www.youtube.com/@NoPriorsPodcast
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
