@@ -32,6 +32,118 @@
 
     
     <item>
+      <title>一句话复述 skill：agent 的瓶颈挪到了说清意图</title>
+      <description>判断出自 Latent Space 的 Grok Bot 那期。另聊了 ARR 注水、后量子加密、AI 冲击创作者、Ramp 榜单、Claude 新功能。
+
+本期内容
+
+1. 创始人的 ARR、runway、盈利怎么注水（Nikunj Kothari · X）
+   看到 ARR 先问上个月进账多少，尽调时银行流水骗不了人
+   https://x.com/nikunj/status/2128534336895111609
+
+2. Vercel 测试 P-384 证书，后量子就绪 96 分（Guillermo Rauch · X）
+   混合密钥交换才是真后量子，P-384 证书只是过渡期多一道锁
+   https://x.com/rauchg/status/2128619417483592118
+
+3. Replit 托管应用默认开启后量子加密（Amjad Masad · X）
+   平台默认开启，用户不改代码就全体升级
+   https://x.com/amasad/status/2128710373033619560
+
+4. Box 加速转向后量子安全（Aaron Levie · X）
+   存几十年企业文件的公司，最怕先存后解
+   https://x.com/levie/status/2128654817367363949
+
+5. AI 怎么冲击媒体和创作者（Peter Yang · X）
+   agent 不看广告，也删口播，没人想清楚 agent 流量怎么变现
+   https://x.com/petergyang/status/2128547882261532843
+
+6. Ramp 榜单：OpenAI 增长落后 Anthropic 12 位（Peter Yang · X）
+   企业卡数据看不到个人订阅，增长排名对基数大的不公平
+   https://x.com/petergyang/status/2128634684859097546
+
+7. 4% 的 Ramp 企业在用 Railway（Nikunj Kothari · X）
+   占比比排名干净，这个渗透率不低
+   https://x.com/nikunj/status/2128648091540865518
+
+8. Claude Personal Finance 推满美国付费用户（Claude · X）
+   碰钱的功能只在美国、只给付费用户、挂 beta，是稳的推法
+   https://x.com/claudeai/status/2128554320027066723
+
+9. Claude 上了 Apple Watch（Claude · X）
+   手表只是语音入口，干活的还在手机和云端
+   https://x.com/claudeai/status/2128507514912407674
+
+10. In Your Own Words：让 agent 先复述你的需求（Lauren Tan, Matt Palmer, swyx · 播客）
+   任务一跑几小时，开跑前三十秒的复述最省返工
+   https://www.youtube.com/watch?v=v5IJwVnTxzg
+
+11. skill 太多挤爆 context，skill 都是 bug fix（Lauren Tan, Matt Palmer, swyx · 播客）
+   skill 会随模型换代过期，但多人场景的身份判断短期还得靠 harness
+   https://www.youtube.com/watch?v=v5IJwVnTxzg
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Fri, 04 Dec 2026 07:08:43 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-04-180839.mp3"
+                 length="13434924"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-04-180839.mp3</guid>
+      <itunes:duration>13:59</itunes:duration>
+      <itunes:summary>判断出自 Latent Space 的 Grok Bot 那期。另聊了 ARR 注水、后量子加密、AI 冲击创作者、Ramp 榜单、Claude 新功能。
+
+本期内容
+
+1. 创始人的 ARR、runway、盈利怎么注水（Nikunj Kothari · X）
+   看到 ARR 先问上个月进账多少，尽调时银行流水骗不了人
+   https://x.com/nikunj/status/2128534336895111609
+
+2. Vercel 测试 P-384 证书，后量子就绪 96 分（Guillermo Rauch · X）
+   混合密钥交换才是真后量子，P-384 证书只是过渡期多一道锁
+   https://x.com/rauchg/status/2128619417483592118
+
+3. Replit 托管应用默认开启后量子加密（Amjad Masad · X）
+   平台默认开启，用户不改代码就全体升级
+   https://x.com/amasad/status/2128710373033619560
+
+4. Box 加速转向后量子安全（Aaron Levie · X）
+   存几十年企业文件的公司，最怕先存后解
+   https://x.com/levie/status/2128654817367363949
+
+5. AI 怎么冲击媒体和创作者（Peter Yang · X）
+   agent 不看广告，也删口播，没人想清楚 agent 流量怎么变现
+   https://x.com/petergyang/status/2128547882261532843
+
+6. Ramp 榜单：OpenAI 增长落后 Anthropic 12 位（Peter Yang · X）
+   企业卡数据看不到个人订阅，增长排名对基数大的不公平
+   https://x.com/petergyang/status/2128634684859097546
+
+7. 4% 的 Ramp 企业在用 Railway（Nikunj Kothari · X）
+   占比比排名干净，这个渗透率不低
+   https://x.com/nikunj/status/2128648091540865518
+
+8. Claude Personal Finance 推满美国付费用户（Claude · X）
+   碰钱的功能只在美国、只给付费用户、挂 beta，是稳的推法
+   https://x.com/claudeai/status/2128554320027066723
+
+9. Claude 上了 Apple Watch（Claude · X）
+   手表只是语音入口，干活的还在手机和云端
+   https://x.com/claudeai/status/2128507514912407674
+
+10. In Your Own Words：让 agent 先复述你的需求（Lauren Tan, Matt Palmer, swyx · 播客）
+   任务一跑几小时，开跑前三十秒的复述最省返工
+   https://www.youtube.com/watch?v=v5IJwVnTxzg
+
+11. skill 太多挤爆 context，skill 都是 bug fix（Lauren Tan, Matt Palmer, swyx · 播客）
+   skill 会随模型换代过期，但多人场景的身份判断短期还得靠 harness
+   https://www.youtube.com/watch?v=v5IJwVnTxzg
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>内部模型别领先公开太多，顺着竞争的安全提议才落地</title>
       <description>这判断来自今天几个 builder 都在转的 RSI 提议。还聊了 Gemini 任务托管、Codex 怎么做产品、Claude 上 AWS 本地部署，和 Octant CEO 讲生物比思维更难建模。
 
@@ -2528,102 +2640,6 @@
 
 6. Peregrine 用 agent 做数据集成和 cold case 调查（Nick Noone、Ben Rudolph · 播客）
    能自动判对错的任务才敢交给 agent；重现已知结论的 demo 别当成办案能力
-   https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>Sutton：合成数据的上限卡在人身上</title>
-      <description>这个判断出自 Training Data 那期 Sutton 访谈。另外聊了 Levie 说有数据的公司该自己训模型、Rauch 的 DESIGN.md 和 token 预算、给 PM 的四个问题、Garry Tan 的 GBrain。
-
-本期内容
-
-1. 有大量数据的公司现在能自己训模型，不用只授权数据（Aaron Levie · X）
-   预训练是不用碰了，但 eval、清洗、防退化的成本他一个字没提
-   https://x.com/levie/status/2094650992818274514
-
-2. DESIGN.md 把设计规范写成 Markdown 喂给模型（Guillermo Rauch · X）
-   它管得住间距和配色，管不住这个页面该不该有这个按钮
-   https://x.com/rauchg/status/2094541309579235680
-
-3. coding token 是基础设施，AI Gateway 加了按人设预算（Guillermo Rauch · X）
-   设上限最容易，难的是知道这笔钱花在谁身上、换回了什么
-   https://x.com/rauchg/status/2094523399280435630
-
-4. PM 该比 lab 的研究员更清楚模型在自己场景上的边界（Madhu Guru · X）
-   前三个问题靠自己攒 eval 能答，第四个是纯赌，他没给方法
-   https://x.com/realmadhuguru/status/2094591503981281503
-
-5. Nan Yu 离开 Linear 加入 OpenAI 做 Codex 和 ChatGPT（Nan Yu · X）
-   Codex 缺的是产品那层壳，不是模型分数
-   https://x.com/thenanyu/status/2094427243565269107
-
-6. OpenAI 公开问：还没试 Codex 的人是被什么拦住的（Thibault Sottiaux · X）
-   一千八百条回复，问题本身承认了一批人连试都没试
-   https://x.com/thsottiaux/status/2094588317245509959
-
-7. GBrain 新增 eval，不带 LLM 读记忆、从对话记录存记忆（Garry Tan · X）
-   memory 没有公认 benchmark，SOTA 不值钱，eval 开源才值钱
-   https://x.com/garrytan/status/2094462971598754010
-
-8. Rich Sutton 说合成数据是个大错误，big world hypothesis（Rich Sutton、Khurram Javed · 播客）
-   上限是决定生成什么的那个人，不是算力；仿真器不会自己更新
-   https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
-
-9. continual learning 缺的是算法：步长优化和 continual backprop（Rich Sutton、Khurram Javed · 播客）
-   Cursor 的 tab 模型用大 batch 绕开了遗忘，也学不会你一个人的东西
-   https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Tue, 01 Sep 2026 08:10:50 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-01-181046.mp3"
-                 length="13176625"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-01-181046.mp3</guid>
-      <itunes:duration>13:43</itunes:duration>
-      <itunes:summary>这个判断出自 Training Data 那期 Sutton 访谈。另外聊了 Levie 说有数据的公司该自己训模型、Rauch 的 DESIGN.md 和 token 预算、给 PM 的四个问题、Garry Tan 的 GBrain。
-
-本期内容
-
-1. 有大量数据的公司现在能自己训模型，不用只授权数据（Aaron Levie · X）
-   预训练是不用碰了，但 eval、清洗、防退化的成本他一个字没提
-   https://x.com/levie/status/2094650992818274514
-
-2. DESIGN.md 把设计规范写成 Markdown 喂给模型（Guillermo Rauch · X）
-   它管得住间距和配色，管不住这个页面该不该有这个按钮
-   https://x.com/rauchg/status/2094541309579235680
-
-3. coding token 是基础设施，AI Gateway 加了按人设预算（Guillermo Rauch · X）
-   设上限最容易，难的是知道这笔钱花在谁身上、换回了什么
-   https://x.com/rauchg/status/2094523399280435630
-
-4. PM 该比 lab 的研究员更清楚模型在自己场景上的边界（Madhu Guru · X）
-   前三个问题靠自己攒 eval 能答，第四个是纯赌，他没给方法
-   https://x.com/realmadhuguru/status/2094591503981281503
-
-5. Nan Yu 离开 Linear 加入 OpenAI 做 Codex 和 ChatGPT（Nan Yu · X）
-   Codex 缺的是产品那层壳，不是模型分数
-   https://x.com/thenanyu/status/2094427243565269107
-
-6. OpenAI 公开问：还没试 Codex 的人是被什么拦住的（Thibault Sottiaux · X）
-   一千八百条回复，问题本身承认了一批人连试都没试
-   https://x.com/thsottiaux/status/2094588317245509959
-
-7. GBrain 新增 eval，不带 LLM 读记忆、从对话记录存记忆（Garry Tan · X）
-   memory 没有公认 benchmark，SOTA 不值钱，eval 开源才值钱
-   https://x.com/garrytan/status/2094462971598754010
-
-8. Rich Sutton 说合成数据是个大错误，big world hypothesis（Rich Sutton、Khurram Javed · 播客）
-   上限是决定生成什么的那个人，不是算力；仿真器不会自己更新
-   https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
-
-9. continual learning 缺的是算法：步长优化和 continual backprop（Rich Sutton、Khurram Javed · 播客）
-   Cursor 的 tab 模型用大 batch 绕开了遗忘，也学不会你一个人的东西
    https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
 
 —
