@@ -32,6 +32,78 @@
 
     
     <item>
+      <title>Ode 的经验：AI 别做新聊天框，塞进旧界面先给新人用</title>
+      <description>结论来自 Latent Space 采访 Ode 那期。另外聊了 Jason Fried 重写 HEY、Levie 和 Garry Tan 谈小团队、Peter Yang 质疑云端 agent、DSPy。
+
+本期内容
+
+1. Jason Fried 谈 37signals 全面转向 AI（Dan Shipper · X）
+   客服能提 PR 比十周重写更值得注意，团队软件比单人版难一千倍
+   https://x.com/danshipper/status/2128905274945872095
+
+2. agent 驱动的公司让十人干百人的活（Aaron Levie · X）
+   更大的威胁来自借 AI 跨进来的相邻公司
+   https://x.com/levie/status/2129092696388354389
+
+3. 三人七个月做到八千万美元年化收入（Garry Tan · X）
+   年化收入和毛利都没拆开，只能当极端样本
+   https://x.com/garrytan/status/2128996104624832709
+
+4. 云端 agent 线程不适合日常知识工作（Peter Yang · X）
+   东西在不在云上，决定云端 agent 有没有用，登录态没人解决好
+   https://x.com/petergyang/status/2128900038587998660
+
+5. 用 DSPy 代替手动重写 prompt（Dan Shipper · X）
+   前提是先有靠谱的 eval，否则只是把错指标优化得漂亮
+   https://x.com/danshipper/status/2128932460205388143
+
+6. Ode 谈按结果定价和 AI 落地的变革管理（Eddie Siegel、Hugh Wimberly · 播客）
+   按小时计费的公司越用 Claude Code 越亏；预填旧界面、先给新人用最容易落地
+   https://www.youtube.com/watch?v=KpqDOP3YoTo
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Sat, 05 Dec 2026 07:06:58 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-05-180654.mp3"
+                 length="10577755"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-05-180654.mp3</guid>
+      <itunes:duration>11:01</itunes:duration>
+      <itunes:summary>结论来自 Latent Space 采访 Ode 那期。另外聊了 Jason Fried 重写 HEY、Levie 和 Garry Tan 谈小团队、Peter Yang 质疑云端 agent、DSPy。
+
+本期内容
+
+1. Jason Fried 谈 37signals 全面转向 AI（Dan Shipper · X）
+   客服能提 PR 比十周重写更值得注意，团队软件比单人版难一千倍
+   https://x.com/danshipper/status/2128905274945872095
+
+2. agent 驱动的公司让十人干百人的活（Aaron Levie · X）
+   更大的威胁来自借 AI 跨进来的相邻公司
+   https://x.com/levie/status/2129092696388354389
+
+3. 三人七个月做到八千万美元年化收入（Garry Tan · X）
+   年化收入和毛利都没拆开，只能当极端样本
+   https://x.com/garrytan/status/2128996104624832709
+
+4. 云端 agent 线程不适合日常知识工作（Peter Yang · X）
+   东西在不在云上，决定云端 agent 有没有用，登录态没人解决好
+   https://x.com/petergyang/status/2128900038587998660
+
+5. 用 DSPy 代替手动重写 prompt（Dan Shipper · X）
+   前提是先有靠谱的 eval，否则只是把错指标优化得漂亮
+   https://x.com/danshipper/status/2128932460205388143
+
+6. Ode 谈按结果定价和 AI 落地的变革管理（Eddie Siegel、Hugh Wimberly · 播客）
+   按小时计费的公司越用 Claude Code 越亏；预填旧界面、先给新人用最容易落地
+   https://www.youtube.com/watch?v=KpqDOP3YoTo
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>一句话复述 skill：agent 的瓶颈挪到了说清意图</title>
       <description>判断出自 Latent Space 的 Grok Bot 那期。另聊了 ARR 注水、后量子加密、AI 冲击创作者、Ramp 榜单、Claude 新功能。
 
@@ -2569,78 +2641,6 @@
 6. Katie Parrott 怎么用 AI 写稿，以及 Compound Writing 插件（Katie Parrott / Natalia Quintero · 播客）
    模型知道的都是公开平均值，稿子独不独特全看你带进去的输入
    https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>Peregrine 敢把九成集成交给 agent，因为有 eval</title>
-      <description>这个判断来自 Training Data 那期 Peregrine。另外聊了 Box 拿 Fable 5.1 跑 eval、Claude Code 降价和拦截数、Peter Yang 的 skill 漂移、Anthropic 的 EFS。
-
-本期内容
-
-1. Box 用自家企业 eval 测 Fable 5.1，涨七个百分点（Aaron Levie · X）
-   总分说明不了什么，三个例子都是中间一步判断错、后面无声地烂掉
-   https://x.com/levie/status/2094851976769257770
-
-2. Claude Code 降 cache read 价格，安全拦截误触发大降（Boris Cherny · X）
-   cache read 降四倍改的是长会话成本结构；误拦少了 85%，漏拦数没给
-   https://x.com/bcherny/status/2094864062186426373
-
-3. 清理 AI skills，以及 skill 被单次对话改漂的问题（Peter Yang · X）
-   照一次失败改规则必然过拟合，攒几次再改并回跑旧例子
-   https://x.com/petergyang/status/2094995775952740795
-
-4. 让 agent 少烦人是没被挖的空间（Nan Yu · X）
-   agent 掉用户常常跟能力无关；但「对话设计师」这个新工种我半信半疑
-   https://x.com/thenanyu/status/2094928205753040999
-
-5. Enterprise Frontier Safeguards：给 agent 加一层监控（Alex Albert · X）
-   会变成标配，因为合规部门要的是出事后能拿出记录；隐私细则还没看到
-   https://x.com/alexalbert__/status/2094889286990446769
-
-6. Peregrine 用 agent 做数据集成和 cold case 调查（Nick Noone、Ben Rudolph · 播客）
-   能自动判对错的任务才敢交给 agent；重现已知结论的 demo 别当成办案能力
-   https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Wed, 02 Sep 2026 08:07:18 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-02-180715.mp3"
-                 length="9977147"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-02-180715.mp3</guid>
-      <itunes:duration>10:23</itunes:duration>
-      <itunes:summary>这个判断来自 Training Data 那期 Peregrine。另外聊了 Box 拿 Fable 5.1 跑 eval、Claude Code 降价和拦截数、Peter Yang 的 skill 漂移、Anthropic 的 EFS。
-
-本期内容
-
-1. Box 用自家企业 eval 测 Fable 5.1，涨七个百分点（Aaron Levie · X）
-   总分说明不了什么，三个例子都是中间一步判断错、后面无声地烂掉
-   https://x.com/levie/status/2094851976769257770
-
-2. Claude Code 降 cache read 价格，安全拦截误触发大降（Boris Cherny · X）
-   cache read 降四倍改的是长会话成本结构；误拦少了 85%，漏拦数没给
-   https://x.com/bcherny/status/2094864062186426373
-
-3. 清理 AI skills，以及 skill 被单次对话改漂的问题（Peter Yang · X）
-   照一次失败改规则必然过拟合，攒几次再改并回跑旧例子
-   https://x.com/petergyang/status/2094995775952740795
-
-4. 让 agent 少烦人是没被挖的空间（Nan Yu · X）
-   agent 掉用户常常跟能力无关；但「对话设计师」这个新工种我半信半疑
-   https://x.com/thenanyu/status/2094928205753040999
-
-5. Enterprise Frontier Safeguards：给 agent 加一层监控（Alex Albert · X）
-   会变成标配，因为合规部门要的是出事后能拿出记录；隐私细则还没看到
-   https://x.com/alexalbert__/status/2094889286990446769
-
-6. Peregrine 用 agent 做数据集成和 cold case 调查（Nick Noone、Ben Rudolph · 播客）
-   能自动判对错的任务才敢交给 agent；重现已知结论的 demo 别当成办案能力
-   https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
