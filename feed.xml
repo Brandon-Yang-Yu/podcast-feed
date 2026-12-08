@@ -32,6 +32,94 @@
 
     
     <item>
+      <title>被 FDA 锁死的制药流程，最适合交给机器人</title>
+      <description>出自 Latent Space 对 Multiply Labs 的采访。另聊了 Levie 谈 agent 与知识库、Codex 停报数、二十人上市、两匹狼。
+
+本期内容
+
+1. Aaron Levie：agent 让企业知识管理变得要命（Aaron Levie · X）
+   agent 会把错的文档执行一千次，但他没回答谁来维护文档
+   https://x.com/levie/status/2130181274728046692
+
+2. swyx：Codex 不再报每日增长数字（Swyx · X）
+   公司不报的数也有信息量，但两个五百万用户口径不同没法比
+   https://x.com/swyx/status/2130149628951793938
+
+3. Spawn 创始人：二十人以内就能上市（Peter Yang · X）
+   人头数很好做漂亮，外包掉的劳动不算在里面
+   https://x.com/petergyang/status/2130105107627102466
+
+4. Rauch：能搭自主公司的 agent 已经有了（Guillermo Rauch · X）
+   看不出是什么产品，演示能跑离真有公司靠它运转还很远
+   https://x.com/rauchg/status/2130009338416951585
+
+5. Vercel 每三个月部署量超过头十年总和（Guillermo Rauch · X）
+   增长大头多半来自 agent 的预览部署，说明不了收入
+   https://x.com/rauchg/status/2129983256737259716
+
+6. Nikunj Kothari：AI 里的两匹狼（Nikunj Kothari · X）
+   AI 抹平执行能力，靠执行吃饭的疼，卡在执行上的飞
+   https://x.com/nikunj/status/2130134221817802837
+
+7. Amjad Masad：自动定理证明走了七十年（Amjad Masad · X）
+   数学最先被机器做掉的方向押对了，时间错了几十年
+   https://x.com/amasad/status/2129955003079250084
+
+8. Multiply Labs 用机器人造细胞疗法（Fred Parietti · 播客）
+   流程锁死让长尾变短，能写死的写死，学习只用在剩下那一截
+   https://www.youtube.com/watch?v=Ra9R_egIXLQ
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Tue, 08 Dec 2026 07:09:04 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-08-180853.mp3"
+                 length="11984605"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-08-180853.mp3</guid>
+      <itunes:duration>12:28</itunes:duration>
+      <itunes:summary>出自 Latent Space 对 Multiply Labs 的采访。另聊了 Levie 谈 agent 与知识库、Codex 停报数、二十人上市、两匹狼。
+
+本期内容
+
+1. Aaron Levie：agent 让企业知识管理变得要命（Aaron Levie · X）
+   agent 会把错的文档执行一千次，但他没回答谁来维护文档
+   https://x.com/levie/status/2130181274728046692
+
+2. swyx：Codex 不再报每日增长数字（Swyx · X）
+   公司不报的数也有信息量，但两个五百万用户口径不同没法比
+   https://x.com/swyx/status/2130149628951793938
+
+3. Spawn 创始人：二十人以内就能上市（Peter Yang · X）
+   人头数很好做漂亮，外包掉的劳动不算在里面
+   https://x.com/petergyang/status/2130105107627102466
+
+4. Rauch：能搭自主公司的 agent 已经有了（Guillermo Rauch · X）
+   看不出是什么产品，演示能跑离真有公司靠它运转还很远
+   https://x.com/rauchg/status/2130009338416951585
+
+5. Vercel 每三个月部署量超过头十年总和（Guillermo Rauch · X）
+   增长大头多半来自 agent 的预览部署，说明不了收入
+   https://x.com/rauchg/status/2129983256737259716
+
+6. Nikunj Kothari：AI 里的两匹狼（Nikunj Kothari · X）
+   AI 抹平执行能力，靠执行吃饭的疼，卡在执行上的飞
+   https://x.com/nikunj/status/2130134221817802837
+
+7. Amjad Masad：自动定理证明走了七十年（Amjad Masad · X）
+   数学最先被机器做掉的方向押对了，时间错了几十年
+   https://x.com/amasad/status/2129955003079250084
+
+8. Multiply Labs 用机器人造细胞疗法（Fred Parietti · 播客）
+   流程锁死让长尾变短，能写死的写死，学习只用在剩下那一截
+   https://www.youtube.com/watch?v=Ra9R_egIXLQ
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>Agent 最先拿下的，是能用一个数字验证的活</title>
       <description>判断出自 Latent Space 的 NeurIPS 论文盘点。另外聊了 Spawn 月花三百万买 token、Levie 的实施层、vercel board、Nock 和 Altman 的 dot。
 
@@ -2528,102 +2616,6 @@
 
 11. ARM CEO 谈芯片设计里 AI 用在哪（Rene Haas · 播客）
    没有文档和 test bench 的数据，模型学不动；RTL 的好例子都锁在内网
-   https://www.youtube.com/@NoPriorsPodcast
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>Arm CEO：没文档的 IP 不能测，也就训不了</title>
-      <description>这句出自 No Priors 采访 Arm CEO Rene Haas。另外聊了 Astra 让 OpenAI 把计划提前六个月、Rauch 看好 WebMCP、Claude in Chrome 的注入攻击数字。
-
-本期内容
-
-1. GPT-6 Astra 全量开放，额度当天全量重置（Sam Altman · X）
-   发布当天敢给所有付费用户清零重算额度，说明推理容量有底
-   https://x.com/sama/status/2095973658867171733
-
-2. Astra 让 OpenAI 把一批计划提前六个月到 DevDay（Thibault Sottiaux · X）
-   生产力涨多少没法验，但提前六个月是个日期，DevDay 当天见分晓
-   https://x.com/thsottiaux/status/2096101429832552872
-
-3. 看好 WebMCP，网页自己把工具暴露给 agent（Guillermo Rauch · X）
-   省掉配 MCP server 这一步是真摩擦；无 bug 软件那句是空话
-   https://x.com/rauchg/status/2096065378598441431
-
-4. 用 Aside AI 当 harness，接 Slack 从两小时缩到三分钟（Garry Tan · X）
-   省的是一次性配置时间，代价是把登录态整个交给一家公司
-   https://x.com/garrytan/status/2095971990645755941
-
-5. 周末练习：把一个你熟的工作流整个自动化（Madhu Guru · X）
-   四个问题里只有评估那条没人做，顺序应该倒过来先做它
-   https://x.com/realmadhuguru/status/2095907570540335174
-
-6. 大多数人以为 AI 写得比它实际好（Zara Zhang · X）
-   你分不出好坏就写不出 eval，文字这块没有单元测试
-   https://x.com/zarazhangrui/status/2096082116828406233
-
-7. Claude in Chrome 全量开放，动作自动批准加分类器拦截（Claude Blog · 博客）
-   Opus 4.5 到 Opus 5 从十七点六掉到三点八；零点三不等于安全
-   https://claude.com/blog/claude-in-chrome-generally-available
-
-8. Cowork 内置浏览器，与你自己的浏览器隔离（Claude Blog · 博客）
-   银行邮箱单点登录默认不导，这个默认值是对的
-   https://claude.com/blog/cowork-built-in-browser
-
-9. Arm CEO 谈芯片验证、AI 补不上的专有数据、下一个瓶颈（Rene Haas · 播客）
-   RTL 卡的是数据不是能力；有没有文档十年前就决定了今天能不能训
-   https://www.youtube.com/@NoPriorsPodcast
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Sat, 05 Sep 2026 08:09:30 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-05-180926.mp3"
-                 length="12369964"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-05-180926.mp3</guid>
-      <itunes:duration>12:53</itunes:duration>
-      <itunes:summary>这句出自 No Priors 采访 Arm CEO Rene Haas。另外聊了 Astra 让 OpenAI 把计划提前六个月、Rauch 看好 WebMCP、Claude in Chrome 的注入攻击数字。
-
-本期内容
-
-1. GPT-6 Astra 全量开放，额度当天全量重置（Sam Altman · X）
-   发布当天敢给所有付费用户清零重算额度，说明推理容量有底
-   https://x.com/sama/status/2095973658867171733
-
-2. Astra 让 OpenAI 把一批计划提前六个月到 DevDay（Thibault Sottiaux · X）
-   生产力涨多少没法验，但提前六个月是个日期，DevDay 当天见分晓
-   https://x.com/thsottiaux/status/2096101429832552872
-
-3. 看好 WebMCP，网页自己把工具暴露给 agent（Guillermo Rauch · X）
-   省掉配 MCP server 这一步是真摩擦；无 bug 软件那句是空话
-   https://x.com/rauchg/status/2096065378598441431
-
-4. 用 Aside AI 当 harness，接 Slack 从两小时缩到三分钟（Garry Tan · X）
-   省的是一次性配置时间，代价是把登录态整个交给一家公司
-   https://x.com/garrytan/status/2095971990645755941
-
-5. 周末练习：把一个你熟的工作流整个自动化（Madhu Guru · X）
-   四个问题里只有评估那条没人做，顺序应该倒过来先做它
-   https://x.com/realmadhuguru/status/2095907570540335174
-
-6. 大多数人以为 AI 写得比它实际好（Zara Zhang · X）
-   你分不出好坏就写不出 eval，文字这块没有单元测试
-   https://x.com/zarazhangrui/status/2096082116828406233
-
-7. Claude in Chrome 全量开放，动作自动批准加分类器拦截（Claude Blog · 博客）
-   Opus 4.5 到 Opus 5 从十七点六掉到三点八；零点三不等于安全
-   https://claude.com/blog/claude-in-chrome-generally-available
-
-8. Cowork 内置浏览器，与你自己的浏览器隔离（Claude Blog · 博客）
-   银行邮箱单点登录默认不导，这个默认值是对的
-   https://claude.com/blog/cowork-built-in-browser
-
-9. Arm CEO 谈芯片验证、AI 补不上的专有数据、下一个瓶颈（Rene Haas · 播客）
-   RTL 卡的是数据不是能力；有没有文档十年前就决定了今天能不能训
    https://www.youtube.com/@NoPriorsPodcast
 
 —
