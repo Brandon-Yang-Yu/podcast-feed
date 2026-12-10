@@ -32,6 +32,118 @@
 
     
     <item>
+      <title>代码便宜了，卡住的是判断做什么、做得对不对</title>
+      <description>这个判断串起了 Peter Yang 和 Garry Tan 的推文。另外聊了 Claude Explore、Dan Shipper 测 AI 写作毛病、Apple 证书变更，和 AI 泡沫播客。
+
+本期内容
+
+1. Claude 发布 Explore，可浏览和复制 artifact（Claude · X）
+   artifact 开始像应用商店，企业默认关闭是对的，权限细节还没讲
+   https://x.com/claudeai/status/2130738235211129256
+
+2. Peter Yang 周末做的五个 artifact（Peter Yang · X）
+   年度回顾读全部聊天记录最值得注意，靠点星排名迟早被刷
+   https://x.com/petergyang/status/2130769744773132656
+
+3. 产品开发瓶颈从代码转到人的注意力（Peter Yang · X）
+   写代码慢曾经是过滤器，现在过滤器没了，review 和判断成了卡点
+   https://x.com/petergyang/status/2130828048664871185
+
+4. 每十八个月组新团队颠覆自己的代码库（Garry Tan · X）
+   方向对，但谁设计 eval 基本决定谁赢，砍预算会逼两边刷分
+   https://x.com/garrytan/status/2130828309609255196
+
+5. 新旧团队用 eval 比输赢，输者砍预算（Garry Tan · X）
+   新团队容易在测试集上赢、上线露馅
+   https://x.com/garrytan/status/2130828544985149816
+
+6. AI 能否识别 slop chop（Dan Shipper · X）
+   判断句子接不接得上，比写出接得上的句子容易
+   https://x.com/danshipper/status/2130712074187657332
+
+7. AI 能否发现写作中漏出的过程痕迹，84% 准确率（Dan Shipper · X）
+   没有基线和样本配比，84% 说明不了什么
+   https://x.com/danshipper/status/2130750427490578507
+
+8. 让模型读出声、让每句都唱起来的 prompt（Nikunj Kothari · X）
+   值得一试，模型挑得出自己写不好的地方
+   https://x.com/nikunj/status/2130565589131477298
+
+9. Apple 2027 年 3 月淘汰 CA 的 ECDSA P-256 密钥（Guillermo Rauch · X）
+   自己管证书的团队现在就去查证书链
+   https://x.com/rauchg/status/2130844732251324793
+
+10. Google AI Ultra 订阅可在 Vercel 工具里用（Guillermo Rauch · X）
+   订阅能拿到第三方工具里跑 agent，比证书那条影响大
+   https://x.com/rauchg/status/2130797506183467454
+
+11. Sequoia 和对冲基金 CEO 聊 AI 是不是泡沫（Lauren Reeder、Will England · 播客）
+   算力转租加价五到六倍；样机变快了，量产这段 AI 几乎没加速
+   https://www.youtube.com/watch?v=qnMXWDf4_lQ
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Thu, 10 Dec 2026 07:07:06 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-10-180702.mp3"
+                 length="12659191"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-10-180702.mp3</guid>
+      <itunes:duration>13:11</itunes:duration>
+      <itunes:summary>这个判断串起了 Peter Yang 和 Garry Tan 的推文。另外聊了 Claude Explore、Dan Shipper 测 AI 写作毛病、Apple 证书变更，和 AI 泡沫播客。
+
+本期内容
+
+1. Claude 发布 Explore，可浏览和复制 artifact（Claude · X）
+   artifact 开始像应用商店，企业默认关闭是对的，权限细节还没讲
+   https://x.com/claudeai/status/2130738235211129256
+
+2. Peter Yang 周末做的五个 artifact（Peter Yang · X）
+   年度回顾读全部聊天记录最值得注意，靠点星排名迟早被刷
+   https://x.com/petergyang/status/2130769744773132656
+
+3. 产品开发瓶颈从代码转到人的注意力（Peter Yang · X）
+   写代码慢曾经是过滤器，现在过滤器没了，review 和判断成了卡点
+   https://x.com/petergyang/status/2130828048664871185
+
+4. 每十八个月组新团队颠覆自己的代码库（Garry Tan · X）
+   方向对，但谁设计 eval 基本决定谁赢，砍预算会逼两边刷分
+   https://x.com/garrytan/status/2130828309609255196
+
+5. 新旧团队用 eval 比输赢，输者砍预算（Garry Tan · X）
+   新团队容易在测试集上赢、上线露馅
+   https://x.com/garrytan/status/2130828544985149816
+
+6. AI 能否识别 slop chop（Dan Shipper · X）
+   判断句子接不接得上，比写出接得上的句子容易
+   https://x.com/danshipper/status/2130712074187657332
+
+7. AI 能否发现写作中漏出的过程痕迹，84% 准确率（Dan Shipper · X）
+   没有基线和样本配比，84% 说明不了什么
+   https://x.com/danshipper/status/2130750427490578507
+
+8. 让模型读出声、让每句都唱起来的 prompt（Nikunj Kothari · X）
+   值得一试，模型挑得出自己写不好的地方
+   https://x.com/nikunj/status/2130565589131477298
+
+9. Apple 2027 年 3 月淘汰 CA 的 ECDSA P-256 密钥（Guillermo Rauch · X）
+   自己管证书的团队现在就去查证书链
+   https://x.com/rauchg/status/2130844732251324793
+
+10. Google AI Ultra 订阅可在 Vercel 工具里用（Guillermo Rauch · X）
+   订阅能拿到第三方工具里跑 agent，比证书那条影响大
+   https://x.com/rauchg/status/2130797506183467454
+
+11. Sequoia 和对冲基金 CEO 聊 AI 是不是泡沫（Lauren Reeder、Will England · 播客）
+   算力转租加价五到六倍；样机变快了，量产这段 AI 几乎没加速
+   https://www.youtube.com/watch?v=qnMXWDf4_lQ
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>MPP 月流水一千五百美元，agent 还在花人办好的 API key</title>
       <description>这个数来自 Latent Space 采访 Apify 的 Jan Čurn。另外聊了 Claude 接入 QuickBooks、Knuth 被勘误淹没、Garry Tan 的 skillify、Nan Yu 和 Peter Yang。
 
@@ -2505,78 +2617,6 @@
 7. Current工具和录一切的the Borg计划（Will（Walleye对冲基金CEO） · 播客）
    他自己承认这东西没法用干净的指标衡量效果，这句话比宣传诚实得多。
    https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>拿着合法权限的 agent，在数据库看来跟勒索软件是一回事</title>
-      <description>判断来自 No Priors 那期 Eon 创始人。另外聊了 Google 一千万买 Spirit 数据、Levie 说互联网没准备好迎接个人 agent、Zara Zhang 说 agent 让注意力更糟。
-
-本期内容
-
-1. Levie 说互联网没准备好迎接个人 agent（Aaron Levie · X）
-   方向对但说得太轻，身份和权限模型怎么改他一个字没提
-   https://x.com/levie/status/2096735726750908464
-
-2. Zara Zhang 说 agent 让注意力更短（Zara Zhang · X）
-   她没说怎么个糟法，同时管十个 agent 把注意力切碎更像真实情况
-   https://x.com/zarazhangrui/status/2096824861108928701
-
-3. Fable 审 Astra 每一处代码改动（Nikunj Kothari · X）
-   模型审模型看不出同一批错，一句夸奖等于零信息
-   https://x.com/nikunj/status/2096798671547646134
-
-4. Google 一千万买 Spirit 破产数据（Ofir Ehrlich、Gonen Stein · 播客）
-   能训 agent 的真实企业数据极少，破产法庭正在变成数据市场
-   https://www.youtube.com/@NoPriorsPodcast
-
-5. 合法权限的 agent 是新的勒索软件（Ofir Ehrlich、Gonen Stein · 播客）
-   防外人那半套检测对它失效，靠的是分类、标签和精确回滚
-   https://www.youtube.com/@NoPriorsPodcast
-
-6. 企业因失控而暂停 AI，非技术人员乱造 agent（Ofir Ehrlich、Gonen Stein · 播客）
-   企业踩了刹车，压力从董事会来，风险在下面兜
-   https://www.youtube.com/@NoPriorsPodcast
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Mon, 07 Sep 2026 08:06:19 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-07-180615.mp3"
-                 length="9879345"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-07-180615.mp3</guid>
-      <itunes:duration>10:17</itunes:duration>
-      <itunes:summary>判断来自 No Priors 那期 Eon 创始人。另外聊了 Google 一千万买 Spirit 数据、Levie 说互联网没准备好迎接个人 agent、Zara Zhang 说 agent 让注意力更糟。
-
-本期内容
-
-1. Levie 说互联网没准备好迎接个人 agent（Aaron Levie · X）
-   方向对但说得太轻，身份和权限模型怎么改他一个字没提
-   https://x.com/levie/status/2096735726750908464
-
-2. Zara Zhang 说 agent 让注意力更短（Zara Zhang · X）
-   她没说怎么个糟法，同时管十个 agent 把注意力切碎更像真实情况
-   https://x.com/zarazhangrui/status/2096824861108928701
-
-3. Fable 审 Astra 每一处代码改动（Nikunj Kothari · X）
-   模型审模型看不出同一批错，一句夸奖等于零信息
-   https://x.com/nikunj/status/2096798671547646134
-
-4. Google 一千万买 Spirit 破产数据（Ofir Ehrlich、Gonen Stein · 播客）
-   能训 agent 的真实企业数据极少，破产法庭正在变成数据市场
-   https://www.youtube.com/@NoPriorsPodcast
-
-5. 合法权限的 agent 是新的勒索软件（Ofir Ehrlich、Gonen Stein · 播客）
-   防外人那半套检测对它失效，靠的是分类、标签和精确回滚
-   https://www.youtube.com/@NoPriorsPodcast
-
-6. 企业因失控而暂停 AI，非技术人员乱造 agent（Ofir Ehrlich、Gonen Stein · 播客）
-   企业踩了刹车，压力从董事会来，风险在下面兜
-   https://www.youtube.com/@NoPriorsPodcast
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
