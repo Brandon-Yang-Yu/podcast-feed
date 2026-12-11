@@ -32,6 +32,118 @@
 
     
     <item>
+      <title>Agent 能开多少个，取决于你能不能验证结果</title>
+      <description>这个判断出自 Lovable CTO 的播客访谈。另聊了 Claude Duet 上线、Vercel 新 eval、开放权重、Levie 谈企业落地和 Google 眼镜。
+
+本期内容
+
+1. Claude Duet 正式上线，少问三分之一（Claude · X）
+   按风险分级授权是对的，但少问之后出错率变没变没说
+   https://x.com/claudeai/status/2131090975585914994
+
+2. Boris Cherny 散步时用 Duet 派活，回来验收 PR（Boris Cherny · X）
+   手机能盯本地 Claude Code session，这个组合以前得自己搭
+   https://x.com/bcherny/status/2131105499487887415
+
+3. Codex app 做了一轮界面简化（Nan Yu · X）
+   调度 agent 的界面怎么设计，各家都还在摸
+   https://x.com/thenanyu/status/2131080812401737931
+
+4. Vercel 用真实踩坑出 Next.js 私有 eval（Guillermo Rauch · X）
+   模型排名没给数据，但从 DX 转向 eval engineering 这句最实在
+   https://x.com/rauchg/status/2131082259918938388
+
+5. Masad：基于公开数据的 base model 应该公开（Amjad Masad · X）
+   公开 base、私留 post-training 的切法比口号有用，大厂未必照做
+   https://x.com/amasad/status/2131273343470915880
+
+6. 印着模型权重的 T 恤（Amjad Masad · X）
+   借九十年代 RSA T 恤说权重只是一串数字
+   https://x.com/amasad/status/2131109776130252818
+
+7. 让开放权重模型保持合法（Garry Tan · X）
+   开放权重合不合法已经是现实问题
+   https://x.com/garrytan/status/2131265227027312837
+
+8. AI 变化太快，企业落地里有套利空间（Aaron Levie · X）
+   只卖结果的 agent-native 服务公司最激进，会抢外包和咨询的饭碗
+   https://x.com/levie/status/2130921538115469704
+
+9. 每家公司都需要 frontier team（Dan Shipper · X）
+   小团队跟上前沿容易，带动全公司流程才难
+   https://x.com/danshipper/status/2131080867108069781
+
+10. Google 眼镜开卖：41 克、9 小时、实时翻译（Josh Woodward · X）
+   物理开关最有用，续航口径没交代
+   https://x.com/joshwoodward/status/2131074439009947711
+
+11. Lovable CTO：验证决定 agent 能扩多大，一周用 Rust 重写 Vite（Fabian（Lovable） · 播客）
+   编译器类任务能放手给 agent，拿用户付费当信号的循环还太慢
+   https://www.youtube.com/watch?v=BSh9_j5MtOA
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Fri, 11 Dec 2026 07:06:11 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-11-180602.mp3"
+                 length="13564491"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-11-180602.mp3</guid>
+      <itunes:duration>14:07</itunes:duration>
+      <itunes:summary>这个判断出自 Lovable CTO 的播客访谈。另聊了 Claude Duet 上线、Vercel 新 eval、开放权重、Levie 谈企业落地和 Google 眼镜。
+
+本期内容
+
+1. Claude Duet 正式上线，少问三分之一（Claude · X）
+   按风险分级授权是对的，但少问之后出错率变没变没说
+   https://x.com/claudeai/status/2131090975585914994
+
+2. Boris Cherny 散步时用 Duet 派活，回来验收 PR（Boris Cherny · X）
+   手机能盯本地 Claude Code session，这个组合以前得自己搭
+   https://x.com/bcherny/status/2131105499487887415
+
+3. Codex app 做了一轮界面简化（Nan Yu · X）
+   调度 agent 的界面怎么设计，各家都还在摸
+   https://x.com/thenanyu/status/2131080812401737931
+
+4. Vercel 用真实踩坑出 Next.js 私有 eval（Guillermo Rauch · X）
+   模型排名没给数据，但从 DX 转向 eval engineering 这句最实在
+   https://x.com/rauchg/status/2131082259918938388
+
+5. Masad：基于公开数据的 base model 应该公开（Amjad Masad · X）
+   公开 base、私留 post-training 的切法比口号有用，大厂未必照做
+   https://x.com/amasad/status/2131273343470915880
+
+6. 印着模型权重的 T 恤（Amjad Masad · X）
+   借九十年代 RSA T 恤说权重只是一串数字
+   https://x.com/amasad/status/2131109776130252818
+
+7. 让开放权重模型保持合法（Garry Tan · X）
+   开放权重合不合法已经是现实问题
+   https://x.com/garrytan/status/2131265227027312837
+
+8. AI 变化太快，企业落地里有套利空间（Aaron Levie · X）
+   只卖结果的 agent-native 服务公司最激进，会抢外包和咨询的饭碗
+   https://x.com/levie/status/2130921538115469704
+
+9. 每家公司都需要 frontier team（Dan Shipper · X）
+   小团队跟上前沿容易，带动全公司流程才难
+   https://x.com/danshipper/status/2131080867108069781
+
+10. Google 眼镜开卖：41 克、9 小时、实时翻译（Josh Woodward · X）
+   物理开关最有用，续航口径没交代
+   https://x.com/joshwoodward/status/2131074439009947711
+
+11. Lovable CTO：验证决定 agent 能扩多大，一周用 Rust 重写 Vite（Fabian（Lovable） · 播客）
+   编译器类任务能放手给 agent，拿用户付费当信号的循环还太慢
+   https://www.youtube.com/watch?v=BSh9_j5MtOA
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>代码便宜了，卡住的是判断做什么、做得对不对</title>
       <description>这个判断串起了 Peter Yang 和 Garry Tan 的推文。另外聊了 Claude Explore、Dan Shipper 测 AI 写作毛病、Apple 证书变更，和 AI 泡沫播客。
 
@@ -2537,86 +2649,6 @@
 5. Aaron Levie 谈个人助理 agent 是新品类（Aaron Levie · X）
    算力和分发站得住，广告变现和用户信任的矛盾他没提
    https://x.com/levie/status/2097412556893852154
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>AI没裁掉工程师律师，倒造出一批新饭碗</title>
-      <description>判断来自 Aaron Levie。另聊 coding agent、agent协作的坑，及对冲基金CEO逼全员用AI。
-
-本期内容
-
-1. Masad说coding agent已顶得上AGI（Amjad Masad · X）
-   写代码这步已经不是问题，审查代码对不对，才是现在卡住的地方。
-   https://x.com/amasad/status/2096936109817135331
-
-2. Levie说AI就业冲击方向和预测反着来（Aaron Levie · X）
-   工程师律师没被裁，AI自己造出网络安全、agent operator这些新岗位，清单还在变长。
-   https://x.com/levie/status/2097004960307449937
-
-3. Steinberger吐槽agent之间的PR协作（Peter Steinberger · X）
-   两边都上了agent，中间那个人还是没被省掉，只是多转达了一层。
-   https://x.com/steipete/status/2097091456234111377
-
-4. Rauch发新工具做代码审查录屏（Guillermo Rauch · X）
-   瓶颈从没人有空写，变成了没人有空看，这个判断说到点子上了。
-   https://x.com/rauchg/status/2097134278358548658
-
-5. Askell设想给AI模型的道德求助邮箱（Amanda Askell · X）
-   难的不是造邮箱，是分辨请求背后有没有人操纵，这一点人类自己都常看不出来。
-   https://x.com/AmandaAskell/status/2096995340654444674
-
-6. 对冲基金CEO发全员邮件强推AI使用（Will（Walleye对冲基金CEO） · 播客）
-   他能这么强推是因为自己是owner operator，不怕被董事会开掉，换成大公司根本推不动。
-   https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
-
-7. Current工具和录一切的the Borg计划（Will（Walleye对冲基金CEO） · 播客）
-   他自己承认这东西没法用干净的指标衡量效果，这句话比宣传诚实得多。
-   https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Tue, 08 Sep 2026 08:13:19 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-08-181315.mp3"
-                 length="10026884"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-08-181315.mp3</guid>
-      <itunes:duration>10:26</itunes:duration>
-      <itunes:summary>判断来自 Aaron Levie。另聊 coding agent、agent协作的坑，及对冲基金CEO逼全员用AI。
-
-本期内容
-
-1. Masad说coding agent已顶得上AGI（Amjad Masad · X）
-   写代码这步已经不是问题，审查代码对不对，才是现在卡住的地方。
-   https://x.com/amasad/status/2096936109817135331
-
-2. Levie说AI就业冲击方向和预测反着来（Aaron Levie · X）
-   工程师律师没被裁，AI自己造出网络安全、agent operator这些新岗位，清单还在变长。
-   https://x.com/levie/status/2097004960307449937
-
-3. Steinberger吐槽agent之间的PR协作（Peter Steinberger · X）
-   两边都上了agent，中间那个人还是没被省掉，只是多转达了一层。
-   https://x.com/steipete/status/2097091456234111377
-
-4. Rauch发新工具做代码审查录屏（Guillermo Rauch · X）
-   瓶颈从没人有空写，变成了没人有空看，这个判断说到点子上了。
-   https://x.com/rauchg/status/2097134278358548658
-
-5. Askell设想给AI模型的道德求助邮箱（Amanda Askell · X）
-   难的不是造邮箱，是分辨请求背后有没有人操纵，这一点人类自己都常看不出来。
-   https://x.com/AmandaAskell/status/2096995340654444674
-
-6. 对冲基金CEO发全员邮件强推AI使用（Will（Walleye对冲基金CEO） · 播客）
-   他能这么强推是因为自己是owner operator，不怕被董事会开掉，换成大公司根本推不动。
-   https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
-
-7. Current工具和录一切的the Borg计划（Will（Walleye对冲基金CEO） · 播客）
-   他自己承认这东西没法用干净的指标衡量效果，这句话比宣传诚实得多。
-   https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
