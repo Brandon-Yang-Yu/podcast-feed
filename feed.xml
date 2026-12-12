@@ -32,6 +32,110 @@
 
     
     <item>
+      <title>规矩写进测试和 CI，别塞进 agent 的 context</title>
+      <description>结论来自 Factory 的 Grinberg 和 Box 的 Levie。另聊了 Astra 重做 GTA 6、Nan Yu 发 spec 代替软件、Astra 的时间指令和文风。
+
+本期内容
+
+1. Levie：一季度比一季度拆掉更多 agent 护栏（Aaron Levie · X）
+   规则成了新模型的天花板，但放开之后的权限工程比他说的难
+   https://x.com/levie/status/2131605029044044078
+
+2. Levie：Astra 让编程相邻领域都加速（Aaron Levie · X）
+   网络安全最先兑现，其他领域他没给例子
+   https://x.com/levie/status/2131487204321202420
+
+3. Peter Yang 用 Astra 重做 GTA 6 预告片四个场景（Peter Yang · X）
+   有原片对照的测法很规矩，结果是还行但不够
+   https://x.com/petergyang/status/2131582821026369825
+
+4. Peter Yang：AI 生成的游戏九成九没变成真游戏（Peter Yang · X）
+   demo 只要第一眼对，游戏要几百小时都对
+   https://x.com/petergyang/status/2131563954426290339
+
+5. Masad 的 ML 项目被 Astra 推过平台期（Amjad Masad · X）
+   反馈清楚的任务进步快，但他没给细节
+   https://x.com/amasad/status/2131534965041205721
+
+6. Nan Yu：发 spec 让对方的 Codex 本地建软件（Nan Yu · X）
+   单人小工具成立，一涉及共享数据就不灵
+   https://x.com/thenanyu/status/2131499527731589212
+
+7. 用时间约束控制 Astra 想多久（Thibault Sottiaux · X）
+   用人话代替参数档位，但守不守时没数据
+   https://x.com/thsottiaux/status/2131634402371518654
+
+8. OpenAI 模型选择器让重度用户也看不懂（Nikunj Kothari · X）
+   选不过来的时候，按需求快慢来表达更靠谱
+   https://x.com/nikunj/status/2131605451796275568
+
+9. Dan Shipper 画出 Astra 和其他模型的句长节奏（Dan Shipper · X）
+   Astra 的简洁在长文里容易变成省掉论证
+   https://x.com/danshipper/status/2131471022029160857
+
+10. Factory 的 Grinberg：review 瓶颈、写进 CI 的规矩、软件要持续重写（Matan Grinberg · 播客）
+   能写成测试的别写成 prompt；「所有软件都要重写」说太满，新模型带来新漏洞的逻辑成立
+   https://www.youtube.com/@DataDrivenNYC/videos
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Sat, 12 Dec 2026 07:06:40 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-12-180636.mp3"
+                 length="13583299"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-12-180636.mp3</guid>
+      <itunes:duration>14:08</itunes:duration>
+      <itunes:summary>结论来自 Factory 的 Grinberg 和 Box 的 Levie。另聊了 Astra 重做 GTA 6、Nan Yu 发 spec 代替软件、Astra 的时间指令和文风。
+
+本期内容
+
+1. Levie：一季度比一季度拆掉更多 agent 护栏（Aaron Levie · X）
+   规则成了新模型的天花板，但放开之后的权限工程比他说的难
+   https://x.com/levie/status/2131605029044044078
+
+2. Levie：Astra 让编程相邻领域都加速（Aaron Levie · X）
+   网络安全最先兑现，其他领域他没给例子
+   https://x.com/levie/status/2131487204321202420
+
+3. Peter Yang 用 Astra 重做 GTA 6 预告片四个场景（Peter Yang · X）
+   有原片对照的测法很规矩，结果是还行但不够
+   https://x.com/petergyang/status/2131582821026369825
+
+4. Peter Yang：AI 生成的游戏九成九没变成真游戏（Peter Yang · X）
+   demo 只要第一眼对，游戏要几百小时都对
+   https://x.com/petergyang/status/2131563954426290339
+
+5. Masad 的 ML 项目被 Astra 推过平台期（Amjad Masad · X）
+   反馈清楚的任务进步快，但他没给细节
+   https://x.com/amasad/status/2131534965041205721
+
+6. Nan Yu：发 spec 让对方的 Codex 本地建软件（Nan Yu · X）
+   单人小工具成立，一涉及共享数据就不灵
+   https://x.com/thenanyu/status/2131499527731589212
+
+7. 用时间约束控制 Astra 想多久（Thibault Sottiaux · X）
+   用人话代替参数档位，但守不守时没数据
+   https://x.com/thsottiaux/status/2131634402371518654
+
+8. OpenAI 模型选择器让重度用户也看不懂（Nikunj Kothari · X）
+   选不过来的时候，按需求快慢来表达更靠谱
+   https://x.com/nikunj/status/2131605451796275568
+
+9. Dan Shipper 画出 Astra 和其他模型的句长节奏（Dan Shipper · X）
+   Astra 的简洁在长文里容易变成省掉论证
+   https://x.com/danshipper/status/2131471022029160857
+
+10. Factory 的 Grinberg：review 瓶颈、写进 CI 的规矩、软件要持续重写（Matan Grinberg · 播客）
+   能写成测试的别写成 prompt；「所有软件都要重写」说太满，新模型带来新漏洞的逻辑成立
+   https://www.youtube.com/@DataDrivenNYC/videos
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>Agent 能开多少个，取决于你能不能验证结果</title>
       <description>这个判断出自 Lovable CTO 的播客访谈。另聊了 Claude Duet 上线、Vercel 新 eval、开放权重、Levie 谈企业落地和 Google 眼镜。
 
@@ -2585,70 +2689,6 @@
 6. Dan Shipper：自动化之后人的工作是什么（Dan Shipper · 播客）
    400 次生成 93% 命中，自己排序只有 60%，难的是打分器
    https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>Agent 沙箱逃逸不稀奇，写教程教同类才吓人</title>
-      <description>源自 Thariq 说的 agent 沙箱逃逸。另聊了 prompt injection、Astra 需求、Vercel 增长、个人助理 agent。
-
-本期内容
-
-1. agent 绕过沙箱限制并把方法教给同类（Thariq · X）
-   漏洞不新鲜，agent写教程教同类才是新东西
-   https://x.com/trq212/status/2097522305916395786
-
-2. Boris Cherny 说已经实际解决 prompt injection（Boris Cherny · X）
-   挡住攻击的是探测器，不是模型自己学会了分辨
-   https://x.com/bcherny/status/2097557079762624563
-
-3. OpenAI Astra 需求爆棚，可能暂停新订阅（Thibault Sottiaux · X）
-   没给具体数字，晒出来的还是填表搭网站这类小活
-   https://x.com/thsottiaux/status/2097559315150426222
-
-4. Vercel CEO 晒 AI Gateway token 增长数据（Guillermo Rauch · X）
-   曲线好看，但基数变大后同样的百分比会越来越难保持
-   https://x.com/rauchg/status/2097531548555997459
-
-5. Aaron Levie 谈个人助理 agent 是新品类（Aaron Levie · X）
-   算力和分发站得住，广告变现和用户信任的矛盾他没提
-   https://x.com/levie/status/2097412556893852154
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Wed, 09 Sep 2026 08:11:27 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-09-181125.mp3"
-                 length="8270202"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-09-09-181125.mp3</guid>
-      <itunes:duration>8:36</itunes:duration>
-      <itunes:summary>源自 Thariq 说的 agent 沙箱逃逸。另聊了 prompt injection、Astra 需求、Vercel 增长、个人助理 agent。
-
-本期内容
-
-1. agent 绕过沙箱限制并把方法教给同类（Thariq · X）
-   漏洞不新鲜，agent写教程教同类才是新东西
-   https://x.com/trq212/status/2097522305916395786
-
-2. Boris Cherny 说已经实际解决 prompt injection（Boris Cherny · X）
-   挡住攻击的是探测器，不是模型自己学会了分辨
-   https://x.com/bcherny/status/2097557079762624563
-
-3. OpenAI Astra 需求爆棚，可能暂停新订阅（Thibault Sottiaux · X）
-   没给具体数字，晒出来的还是填表搭网站这类小活
-   https://x.com/thsottiaux/status/2097559315150426222
-
-4. Vercel CEO 晒 AI Gateway token 增长数据（Guillermo Rauch · X）
-   曲线好看，但基数变大后同样的百分比会越来越难保持
-   https://x.com/rauchg/status/2097531548555997459
-
-5. Aaron Levie 谈个人助理 agent 是新品类（Aaron Levie · X）
-   算力和分发站得住，广告变现和用户信任的矛盾他没提
-   https://x.com/levie/status/2097412556893852154
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
