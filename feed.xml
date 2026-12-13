@@ -32,6 +32,126 @@
 
     
     <item>
+      <title>模型够聪明了，agent 卡在默认行为上</title>
+      <description>这个结论来自 No Priors 采访 Scott Wu 那期。另外聊了 Astra 发布、Nikunj 让模型修父母家网络、Levie 谈行业外溢、短篇游戏。
+
+本期内容
+
+1. Altman 宣传 GPT-6.3 Astra 能点龙虾沙拉（Sam Altman · X）
+   全是大词没有例子，信息量接近零
+   https://x.com/sama/status/2131870791688175710
+
+2. Astra 发布后降速，现已恢复（Thibault Sottiaux · X）
+   第一天的评测多在限流下测的，打个折听
+   https://x.com/thsottiaux/status/2131869234397696476
+
+3. 让 Astra 自己挑例子剪视频，别挑游戏和动画（Thibault Sottiaux · X）
+   OpenAI 自己人也承认游戏动画 demo 看腻了
+   https://x.com/thsottiaux/status/2131944016975696273
+
+4. Garry Tan 用 Astra 同时修所有项目（Garry Tan · X）
+   只是心情，没有信息
+   https://x.com/garrytan/status/2131933774892118036
+
+5. Ryo Lu 回程路上用 Astra 做日月潭场景（Ryo Lu · X）
+   能点开的成品，但三维场景是老演示项
+   https://x.com/ryolu_/status/2131953317786083708
+
+6. Astra 三档对比重写烂代码库（Dan Shipper · X）
+   任务选得好，但推文没数字，得看报告
+   https://x.com/danshipper/status/2131880392089075846
+
+7. 一小时修好父母家网络、电视和摄像头（Nikunj Kothari · X）
+   拿推特书签当 context 很聪明，砍价才是真考验
+   https://x.com/nikunj/status/2131728344714772732
+
+8. 代码领域的杠杆会外溢到其他行业（Aaron Levie · X）
+   推理通，但制造和机器人会慢好几年
+   https://x.com/levie/status/2131805294619676965
+
+9. GTA 6 七十小时评测：AI 做不出这种手工（Peter Yang · X）
+   Astra 热潮当天最好的对照
+   https://x.com/petergyang/status/2131891791440019772
+
+10. 想要半小时、五美元的短篇游戏（Thariq · X）
+   这正好是一个人加模型能做完的尺寸
+   https://x.com/trq212/status/2131839966821163019
+
+11. Scott Wu 谈 AI 安全大年和智能饱和（Scott Wu · 播客）
+   多模型交叉找漏洞很实在，agent 卡在默认行为不在智力
+   https://www.youtube.com/watch?v=K-7ml6dpVJo
+
+12. 模型只是引擎，周边机制还有魔法（Garry Tan · X）
+   跟 Scott Wu 卖结果的说法是一回事
+   https://x.com/garrytan/status/2131862450823905352
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Sun, 13 Dec 2026 07:05:07 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-13-180503.mp3"
+                 length="11976664"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-13-180503.mp3</guid>
+      <itunes:duration>12:28</itunes:duration>
+      <itunes:summary>这个结论来自 No Priors 采访 Scott Wu 那期。另外聊了 Astra 发布、Nikunj 让模型修父母家网络、Levie 谈行业外溢、短篇游戏。
+
+本期内容
+
+1. Altman 宣传 GPT-6.3 Astra 能点龙虾沙拉（Sam Altman · X）
+   全是大词没有例子，信息量接近零
+   https://x.com/sama/status/2131870791688175710
+
+2. Astra 发布后降速，现已恢复（Thibault Sottiaux · X）
+   第一天的评测多在限流下测的，打个折听
+   https://x.com/thsottiaux/status/2131869234397696476
+
+3. 让 Astra 自己挑例子剪视频，别挑游戏和动画（Thibault Sottiaux · X）
+   OpenAI 自己人也承认游戏动画 demo 看腻了
+   https://x.com/thsottiaux/status/2131944016975696273
+
+4. Garry Tan 用 Astra 同时修所有项目（Garry Tan · X）
+   只是心情，没有信息
+   https://x.com/garrytan/status/2131933774892118036
+
+5. Ryo Lu 回程路上用 Astra 做日月潭场景（Ryo Lu · X）
+   能点开的成品，但三维场景是老演示项
+   https://x.com/ryolu_/status/2131953317786083708
+
+6. Astra 三档对比重写烂代码库（Dan Shipper · X）
+   任务选得好，但推文没数字，得看报告
+   https://x.com/danshipper/status/2131880392089075846
+
+7. 一小时修好父母家网络、电视和摄像头（Nikunj Kothari · X）
+   拿推特书签当 context 很聪明，砍价才是真考验
+   https://x.com/nikunj/status/2131728344714772732
+
+8. 代码领域的杠杆会外溢到其他行业（Aaron Levie · X）
+   推理通，但制造和机器人会慢好几年
+   https://x.com/levie/status/2131805294619676965
+
+9. GTA 6 七十小时评测：AI 做不出这种手工（Peter Yang · X）
+   Astra 热潮当天最好的对照
+   https://x.com/petergyang/status/2131891791440019772
+
+10. 想要半小时、五美元的短篇游戏（Thariq · X）
+   这正好是一个人加模型能做完的尺寸
+   https://x.com/trq212/status/2131839966821163019
+
+11. Scott Wu 谈 AI 安全大年和智能饱和（Scott Wu · 播客）
+   多模型交叉找漏洞很实在，agent 卡在默认行为不在智力
+   https://www.youtube.com/watch?v=K-7ml6dpVJo
+
+12. 模型只是引擎，周边机制还有魔法（Garry Tan · X）
+   跟 Scott Wu 卖结果的说法是一回事
+   https://x.com/garrytan/status/2131862450823905352
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>规矩写进测试和 CI，别塞进 agent 的 context</title>
       <description>结论来自 Factory 的 Grinberg 和 Box 的 Levie。另聊了 Astra 重做 GTA 6、Nan Yu 发 spec 代替软件、Astra 的时间指令和文风。
 
@@ -2617,78 +2737,6 @@
 9. Isomorphic Labs 想把药物发现搬进电脑（Max Jaderberg · 播客）
    排行榜上的实验精度虚线是硬标准，大鼠毒性实验只有三成预测力
    https://www.youtube.com/@NoPriorsPodcast
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>生成跑四百遍能命中，挑出对的那个还得靠人</title>
-      <description>判断出自 Dan Shipper 的闭幕演讲。另外聊了 803 家公司供应商清单、SPC 的两类公司、Jensen 风波、Google Tabletop。
-
-本期内容
-
-1. 爬 803 家公司 sub-processor 清单看 AI 基建（Nikunj Kothari · X）
-   多供应商涨到 44%，模型商锁不住客户；中国模型靠视频进场
-   https://x.com/nikunj/status/2120669243918418237
-
-2. 现在只有两类公司：AI 扩散和 AI 前沿（Aditya Agarwal · X）
-   方向有道理，但例子全是自己投的，前沿类回报要按十年算
-   https://x.com/adityaag/status/2120578134177464356
-
-3. builder 们对 Jensen Huang 风波的反应（Peter Yang、Garry Tan、Amjad Masad · X）
-   关键人风险成立，背后有人推的说法没有证据
-   https://x.com/amasad/status/2120671838909194695
-
-4. Google Labs 新实验 Tabletop（Google Labs · X）
-   生成一次性小应用很对路，留存在候补阶段看不出来
-   https://x.com/GoogleLabs/status/2120549258692882702
-
-5. 做好产品仍然需要人的专注和热爱（Guillermo Rauch · X）
-   一句口号，Dan Shipper 的演讲给了它实验支撑
-   https://x.com/rauchg/status/2120601000176439478
-
-6. Dan Shipper：自动化之后人的工作是什么（Dan Shipper · 播客）
-   400 次生成 93% 命中，自己排序只有 60%，难的是打分器
-   https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-153258.mp3"
-                 length="13102646"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-153258.mp3</guid>
-      <itunes:duration>13:38</itunes:duration>
-      <itunes:summary>判断出自 Dan Shipper 的闭幕演讲。另外聊了 803 家公司供应商清单、SPC 的两类公司、Jensen 风波、Google Tabletop。
-
-本期内容
-
-1. 爬 803 家公司 sub-processor 清单看 AI 基建（Nikunj Kothari · X）
-   多供应商涨到 44%，模型商锁不住客户；中国模型靠视频进场
-   https://x.com/nikunj/status/2120669243918418237
-
-2. 现在只有两类公司：AI 扩散和 AI 前沿（Aditya Agarwal · X）
-   方向有道理，但例子全是自己投的，前沿类回报要按十年算
-   https://x.com/adityaag/status/2120578134177464356
-
-3. builder 们对 Jensen Huang 风波的反应（Peter Yang、Garry Tan、Amjad Masad · X）
-   关键人风险成立，背后有人推的说法没有证据
-   https://x.com/amasad/status/2120671838909194695
-
-4. Google Labs 新实验 Tabletop（Google Labs · X）
-   生成一次性小应用很对路，留存在候补阶段看不出来
-   https://x.com/GoogleLabs/status/2120549258692882702
-
-5. 做好产品仍然需要人的专注和热爱（Guillermo Rauch · X）
-   一句口号，Dan Shipper 的演讲给了它实验支撑
-   https://x.com/rauchg/status/2120601000176439478
-
-6. Dan Shipper：自动化之后人的工作是什么（Dan Shipper · 播客）
-   400 次生成 93% 命中，自己排序只有 60%，难的是打分器
-   https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
