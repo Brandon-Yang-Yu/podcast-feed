@@ -32,6 +32,86 @@
 
     
     <item>
+      <title>Agent 跑太快，Basecamp 动态页里先看不见人了</title>
+      <description>这个结论来自 Jason Fried 上 AI &amp; I 那期。另外聊了 Astra 复刻 GTA 6、AI 与老旧基础设施、Levie 谈创意行业、Rauch 谈非程序员、Karri 谈 agent 记账。
+
+本期内容
+
+1. Peter Yang 用 Astra Ultra 复刻 GTA 6 预告镜头（Peter Yang · X）
+   额度只用百分之三值得注意，效果是自评，进步可能来自 persistent 跑法
+   https://x.com/petergyang/status/2132254033054498842
+
+2. AI 改写老旧关键基础设施的软件经济（Amjad Masad · X）
+   模型擅长读老代码是真的，偏向防守方的说法缺数据
+   https://x.com/amasad/status/2132195021084610570
+
+3. 2027 年用 token 重写底层架构，同时烧 token 打补丁（Nikunj Kothari · X）
+   打补丁是过渡手段，说明防守方眼下仍被动
+   https://x.com/nikunj/status/2132287124024303811
+
+4. Agent 将重塑游戏、影视等创意行业（Aaron Levie · X）
+   生产变便宜了，注意力没变多，分发和挑选才是难处
+   https://x.com/levie/status/2132346105824502059
+
+5. 不懂代码的人也在做出厉害东西（Guillermo Rauch · X）
+   小测试恰好是 agent 最需要的护栏，这条更像立场
+   https://x.com/rauchg/status/2132198167341109454
+
+6. Linear CEO 谈跑完 agent 不知道干了什么（Peter Yang / Karri Saarinen · X）
+   agent 的产出缺一个账本，让项目来承担这个角色
+   https://x.com/petergyang/status/2132279447936254228
+
+7. Jason Fried 谈两种速度与 SaaS 末日（Jason Fried / Dan Shipper · 播客）
+   人的界面扛不住 agent 的速度；低价群组软件难被自建替代，但新 SaaS 很难起步
+   https://www.youtube.com/watch?v=8EVMh017XPk
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Mon, 14 Dec 2026 07:05:29 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-14-180508.mp3"
+                 length="10573993"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-14-180508.mp3</guid>
+      <itunes:duration>11:00</itunes:duration>
+      <itunes:summary>这个结论来自 Jason Fried 上 AI &amp; I 那期。另外聊了 Astra 复刻 GTA 6、AI 与老旧基础设施、Levie 谈创意行业、Rauch 谈非程序员、Karri 谈 agent 记账。
+
+本期内容
+
+1. Peter Yang 用 Astra Ultra 复刻 GTA 6 预告镜头（Peter Yang · X）
+   额度只用百分之三值得注意，效果是自评，进步可能来自 persistent 跑法
+   https://x.com/petergyang/status/2132254033054498842
+
+2. AI 改写老旧关键基础设施的软件经济（Amjad Masad · X）
+   模型擅长读老代码是真的，偏向防守方的说法缺数据
+   https://x.com/amasad/status/2132195021084610570
+
+3. 2027 年用 token 重写底层架构，同时烧 token 打补丁（Nikunj Kothari · X）
+   打补丁是过渡手段，说明防守方眼下仍被动
+   https://x.com/nikunj/status/2132287124024303811
+
+4. Agent 将重塑游戏、影视等创意行业（Aaron Levie · X）
+   生产变便宜了，注意力没变多，分发和挑选才是难处
+   https://x.com/levie/status/2132346105824502059
+
+5. 不懂代码的人也在做出厉害东西（Guillermo Rauch · X）
+   小测试恰好是 agent 最需要的护栏，这条更像立场
+   https://x.com/rauchg/status/2132198167341109454
+
+6. Linear CEO 谈跑完 agent 不知道干了什么（Peter Yang / Karri Saarinen · X）
+   agent 的产出缺一个账本，让项目来承担这个角色
+   https://x.com/petergyang/status/2132279447936254228
+
+7. Jason Fried 谈两种速度与 SaaS 末日（Jason Fried / Dan Shipper · 播客）
+   人的界面扛不住 agent 的速度；低价群组软件难被自建替代，但新 SaaS 很难起步
+   https://www.youtube.com/watch?v=8EVMh017XPk
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>模型够聪明了，agent 卡在默认行为上</title>
       <description>这个结论来自 No Priors 采访 Scott Wu 那期。另外聊了 Astra 发布、Nikunj 让模型修父母家网络、Levie 谈行业外溢、短篇游戏。
 
@@ -2641,102 +2721,6 @@
 6. Trajectory 的 Ronak 谈持续学习和定制训练（Ronak · 播客）
    Harvey 的 4% 到 18% 没跟前沿比；group size 一要是成立，最大的人工成本就没了
    https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>让 Claude 干好活，大部分功夫在补它缺的上下文</title>
-      <description>这句出自 Alex Albert 转发 Claude Meetings。另外聊了 Levie 实测 Gemini 4 Hydrogen、Rauch 的 UI SDK、Codex 征集改进、Replit Agent 买广告，和 Isomorphic 谈 AI 做药。
-
-本期内容
-
-1. Gemini 4 Hydrogen 在 Gemini App 上线（Josh Woodward · X）
-   厂商发布没数字，听听就行
-   https://x.com/joshwoodward/status/2120942262054232392
-
-2. Box 实测 Hydrogen：准确率涨五点，用时减半（Aaron Levie · X）
-   时间砍半最有分量，但这是 Box 自家不公开的 eval
-   https://x.com/levie/status/2120947988143198302
-
-3. Claude Meetings 以可见参会者身份进会议（Claude · X）
-   会上就干活、会后产出和上下文绑在一个页面
-   https://x.com/claudeai/status/2120973996304830859
-
-4. 让 Claude 干好活主要靠补上下文（Alex Albert · X）
-   口头决定从没写下来，任何 agent 都拿不到
-   https://x.com/alexalbert__/status/2120983722182988206
-
-5. UI SDK：给 agent 的 UI 指令集（Guillermo Rauch · X）
-   把可访问性封进底层是对的，零取舍的说法要打问号
-   https://x.com/rauchg/status/2120966768483262648
-
-6. Codex 怎么改进，别说模型（Thibault Sottiaux · X）
-   近八千条回复，模型以外的外壳决定体验
-   https://x.com/thsottiaux/status/2121062974161092792
-
-7. 新 agent 发布前有人花钱买好评（Peter Steinberger · X）
-   这周看夸新 agent 的推文，先找实测数字
-   https://x.com/steipete/status/2121009372470067544
-
-8. Replit Agent 能替你买东西和买广告（Amjad Masad · X）
-   花钱不可逆，没说上限和确认机制就没法判断
-   https://x.com/amasad/status/2121018020520931712
-
-9. Isomorphic Labs 想把药物发现搬进电脑（Max Jaderberg · 播客）
-   排行榜上的实验精度虚线是硬标准，大鼠毒性实验只有三成预测力
-   https://www.youtube.com/@NoPriorsPodcast
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Fri, 13 Nov 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-154148.mp3"
-                 length="11552435"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-154148.mp3</guid>
-      <itunes:duration>12:01</itunes:duration>
-      <itunes:summary>这句出自 Alex Albert 转发 Claude Meetings。另外聊了 Levie 实测 Gemini 4 Hydrogen、Rauch 的 UI SDK、Codex 征集改进、Replit Agent 买广告，和 Isomorphic 谈 AI 做药。
-
-本期内容
-
-1. Gemini 4 Hydrogen 在 Gemini App 上线（Josh Woodward · X）
-   厂商发布没数字，听听就行
-   https://x.com/joshwoodward/status/2120942262054232392
-
-2. Box 实测 Hydrogen：准确率涨五点，用时减半（Aaron Levie · X）
-   时间砍半最有分量，但这是 Box 自家不公开的 eval
-   https://x.com/levie/status/2120947988143198302
-
-3. Claude Meetings 以可见参会者身份进会议（Claude · X）
-   会上就干活、会后产出和上下文绑在一个页面
-   https://x.com/claudeai/status/2120973996304830859
-
-4. 让 Claude 干好活主要靠补上下文（Alex Albert · X）
-   口头决定从没写下来，任何 agent 都拿不到
-   https://x.com/alexalbert__/status/2120983722182988206
-
-5. UI SDK：给 agent 的 UI 指令集（Guillermo Rauch · X）
-   把可访问性封进底层是对的，零取舍的说法要打问号
-   https://x.com/rauchg/status/2120966768483262648
-
-6. Codex 怎么改进，别说模型（Thibault Sottiaux · X）
-   近八千条回复，模型以外的外壳决定体验
-   https://x.com/thsottiaux/status/2121062974161092792
-
-7. 新 agent 发布前有人花钱买好评（Peter Steinberger · X）
-   这周看夸新 agent 的推文，先找实测数字
-   https://x.com/steipete/status/2121009372470067544
-
-8. Replit Agent 能替你买东西和买广告（Amjad Masad · X）
-   花钱不可逆，没说上限和确认机制就没法判断
-   https://x.com/amasad/status/2121018020520931712
-
-9. Isomorphic Labs 想把药物发现搬进电脑（Max Jaderberg · 播客）
-   排行榜上的实验精度虚线是硬标准，大鼠毒性实验只有三成预测力
-   https://www.youtube.com/@NoPriorsPodcast
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
