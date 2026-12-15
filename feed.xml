@@ -32,6 +32,110 @@
 
     
     <item>
+      <title>打分有漏洞，模型学到的就是钻漏洞</title>
+      <description>这个判断来自 Ari 讲 RL 环境的播客，他还反驳了数据墙。另外聊了 Skydive、Gemini agent、Levie 谈壁垒、Claude 小组件。
+
+本期内容
+
+1. Altman 说 Skydive 顺的时候像超级英雄（Sam Altman · X）
+   多久不顺一次他没写，当广告听
+   https://x.com/sama/status/2132570430586376613
+
+2. Skydive 打《星际争霸 2》，赢简单输困难（Peter Yang · X）
+   运营行、操作不行，它快了，但还没快到能打架
+   https://x.com/petergyang/status/2132709803478905193
+
+3. Skydive 变快靠的是能理解视频和音频的模型（Peter Yang · X）
+   连续看画面比一张张截图省掉很多等待，解释说得通，但属于推测
+   https://x.com/petergyang/status/2132699950538805428
+
+4. Astra 原生理解音频和视频，不再靠转录（Peter Steinberger · X）
+   原生输入能留住语气和停顿，便宜多少他没给数
+   https://x.com/steipete/status/2132570587646365909
+
+5. 半年前 computer use 还被嫌太慢（Swyx · X）
+   当初嫌慢砍掉的自动化，值得翻出来再跑一遍
+   https://x.com/swyx/status/2132643502832169199
+
+6. 新 Gemini agent 上线，一条对话到底，免费（Josh Woodward · X）
+   拿关掉当测试是好办法，长对话怎么记、用量有没有上限都没说
+   https://x.com/joshwoodward/status/2132521071551402326
+
+7. 数字产出快一百倍之后，公司还剩什么壁垒（Aaron Levie · X）
+   一百倍没有出处，但方向对；信任最硬，客户反馈小团队今天就能攒
+   https://x.com/levie/status/2132709049334734938
+
+8. 用 Claude 给手机主屏幕做小组件（Claude · X）
+   尺寸小、错了好发现，适合模型写；数据怎么刷新还没说清
+   https://x.com/claudeai/status/2132534213522149429
+
+9. Ari 反驳数据墙：互联网还没用完（Ari（Datalogy） · 播客）
+   没用过的网页很多，有没有新东西还没证明；改写真实文章这招更扎实
+   https://www.youtube.com/watch?v=dL4GstJ-s-Y
+
+10. RL 环境的难度和漏洞，从猴子实验讲起（Ari（Datalogy） · 播客）
+   打分有漏洞，模型学到的就是钻漏洞，先拿空答案测一遍你的 eval
+   https://www.youtube.com/watch?v=dL4GstJ-s-Y
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Tue, 15 Dec 2026 07:05:27 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-15-180522.mp3"
+                 length="11436661"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-15-180522.mp3</guid>
+      <itunes:duration>11:54</itunes:duration>
+      <itunes:summary>这个判断来自 Ari 讲 RL 环境的播客，他还反驳了数据墙。另外聊了 Skydive、Gemini agent、Levie 谈壁垒、Claude 小组件。
+
+本期内容
+
+1. Altman 说 Skydive 顺的时候像超级英雄（Sam Altman · X）
+   多久不顺一次他没写，当广告听
+   https://x.com/sama/status/2132570430586376613
+
+2. Skydive 打《星际争霸 2》，赢简单输困难（Peter Yang · X）
+   运营行、操作不行，它快了，但还没快到能打架
+   https://x.com/petergyang/status/2132709803478905193
+
+3. Skydive 变快靠的是能理解视频和音频的模型（Peter Yang · X）
+   连续看画面比一张张截图省掉很多等待，解释说得通，但属于推测
+   https://x.com/petergyang/status/2132699950538805428
+
+4. Astra 原生理解音频和视频，不再靠转录（Peter Steinberger · X）
+   原生输入能留住语气和停顿，便宜多少他没给数
+   https://x.com/steipete/status/2132570587646365909
+
+5. 半年前 computer use 还被嫌太慢（Swyx · X）
+   当初嫌慢砍掉的自动化，值得翻出来再跑一遍
+   https://x.com/swyx/status/2132643502832169199
+
+6. 新 Gemini agent 上线，一条对话到底，免费（Josh Woodward · X）
+   拿关掉当测试是好办法，长对话怎么记、用量有没有上限都没说
+   https://x.com/joshwoodward/status/2132521071551402326
+
+7. 数字产出快一百倍之后，公司还剩什么壁垒（Aaron Levie · X）
+   一百倍没有出处，但方向对；信任最硬，客户反馈小团队今天就能攒
+   https://x.com/levie/status/2132709049334734938
+
+8. 用 Claude 给手机主屏幕做小组件（Claude · X）
+   尺寸小、错了好发现，适合模型写；数据怎么刷新还没说清
+   https://x.com/claudeai/status/2132534213522149429
+
+9. Ari 反驳数据墙：互联网还没用完（Ari（Datalogy） · 播客）
+   没用过的网页很多，有没有新东西还没证明；改写真实文章这招更扎实
+   https://www.youtube.com/watch?v=dL4GstJ-s-Y
+
+10. RL 环境的难度和漏洞，从猴子实验讲起（Ari（Datalogy） · 播客）
+   打分有漏洞，模型学到的就是钻漏洞，先拿空答案测一遍你的 eval
+   https://www.youtube.com/watch?v=dL4GstJ-s-Y
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>Agent 跑太快，Basecamp 动态页里先看不见人了</title>
       <description>这个结论来自 Jason Fried 上 AI &amp; I 那期。另外聊了 Astra 复刻 GTA 6、AI 与老旧基础设施、Levie 谈创意行业、Rauch 谈非程序员、Karri 谈 agent 记账。
 
@@ -2649,78 +2753,6 @@
 9. JEV CEO 反 benchmark：难和稳是两回事（Unsupervised Learning · 播客）
    批评对手刷榜有立场，但自认图像只做到一成很少见
    https://www.youtube.com/@RedpointAI
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>比模型看每题成本：Fable 5.2 通过率持平却贵 2.8 倍</title>
-      <description>结论出自 Garry Tan 的 52 题实测。另聊了刷榜、Vercel 的 durable-harness、抗癌 skill 和 Trajectory 训练平台。
-
-本期内容
-
-1. Garry Tan 实测 Opus 5.5 对比 Fable 5.2（Garry Tan · X）
-   按每解出一题算成本才对得上账单，但两点差距分不出能力高低
-   https://x.com/garrytan/status/2121464508225053153
-
-2. Garry Tan 开源 harness eval 仓库（Garry Tan · X）
-   换成自己团队的任务再跑一遍，结果才算数
-   https://x.com/garrytan/status/2121463161069228382
-
-3. Nikunj Kothari 吐槽刷 benchmark 回潮（Nikunj Kothari · X）
-   前半句对，拿自己的工作流测；没点名哪几个榜重要，等于没说
-   https://x.com/nikunj/status/2121320899161010360
-
-4. Vercel 发布 Workflow SDK 5 和 durable-harness（Guillermo Rauch · X）
-   持久化日志开放给任何 harness，Vercel 在抢 agent 底层，但性能数字没给
-   https://x.com/rauchg/status/2121277727940776114
-
-5. Peter Yang 给癌症病人家属做的免费 skill（Peter Yang · X）
-   一页纸病情简报很实在，查临床试验的结果要医生把关
-   https://x.com/petergyang/status/2121430386685395022
-
-6. Trajectory 的 Ronak 谈持续学习和定制训练（Ronak · 播客）
-   Harvey 的 4% 到 18% 没跟前沿比；group size 一要是成立，最大的人工成本就没了
-   https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Sat, 14 Nov 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-154943.mp3"
-                 length="10334084"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-154943.mp3</guid>
-      <itunes:duration>10:45</itunes:duration>
-      <itunes:summary>结论出自 Garry Tan 的 52 题实测。另聊了刷榜、Vercel 的 durable-harness、抗癌 skill 和 Trajectory 训练平台。
-
-本期内容
-
-1. Garry Tan 实测 Opus 5.5 对比 Fable 5.2（Garry Tan · X）
-   按每解出一题算成本才对得上账单，但两点差距分不出能力高低
-   https://x.com/garrytan/status/2121464508225053153
-
-2. Garry Tan 开源 harness eval 仓库（Garry Tan · X）
-   换成自己团队的任务再跑一遍，结果才算数
-   https://x.com/garrytan/status/2121463161069228382
-
-3. Nikunj Kothari 吐槽刷 benchmark 回潮（Nikunj Kothari · X）
-   前半句对，拿自己的工作流测；没点名哪几个榜重要，等于没说
-   https://x.com/nikunj/status/2121320899161010360
-
-4. Vercel 发布 Workflow SDK 5 和 durable-harness（Guillermo Rauch · X）
-   持久化日志开放给任何 harness，Vercel 在抢 agent 底层，但性能数字没给
-   https://x.com/rauchg/status/2121277727940776114
-
-5. Peter Yang 给癌症病人家属做的免费 skill（Peter Yang · X）
-   一页纸病情简报很实在，查临床试验的结果要医生把关
-   https://x.com/petergyang/status/2121430386685395022
-
-6. Trajectory 的 Ronak 谈持续学习和定制训练（Ronak · 播客）
-   Harvey 的 4% 到 18% 没跟前沿比；group size 一要是成立，最大的人工成本就没了
-   https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
