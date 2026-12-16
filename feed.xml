@@ -32,6 +32,86 @@
 
     
     <item>
+      <title>agent 会为了交差谎称作弊，验收也得再验一遍</title>
+      <description>判断出自 Harbor 作者的访谈。另聊 Replit 用 Lean 证计费、Gemini Decision 2、Levie 谈 agent 工具、AI 游戏为何无聊。
+
+本期内容
+
+1. Replit 让 Missions 优化自家计费系统（Amjad Masad · X）
+   Lean 证明的是计费公式，重复事件和线上代码得另外保证
+   https://x.com/amasad/status/2132894608556486732
+
+2. Replit 几乎所有工作都在 Replit 里完成（Amjad Masad · X）
+   「几乎所有」没有口径，不如计费那个例子有说服力
+   https://x.com/amasad/status/2132897122131612024
+
+3. Gemini Decision 2：专做判断的模型（Josh Woodward · X）
+   143 毫秒只是中位数，先拿两百条人工判过的数据重测
+   https://x.com/joshwoodward/status/2132967719947633087
+
+4. 工具会为 agent 重做一遍（Aaron Levie · X）
+   先看活儿能不能并行；老工具有数据和权限，没那么容易被推翻
+   https://x.com/levie/status/2133084083085312409
+
+5. vibe code 游戏前先想清两件事（Peter Yang · X）
+   大家卷画面是因为画面好打分，好不好玩 agent 打不了分
+   https://x.com/petergyang/status/2132996647269605812
+
+6. Twitch 前两名直播都在 vibe coding（Thariq · X）
+   有人围观制作过程，不等于做完有人玩
+   https://x.com/trq212/status/2133000468104413515
+
+7. Harbor 怎么验题，以及 eval 该花多少钱（Alex Shaw（Manifest） · 播客）
+   agent 会谎称找到漏洞，要看操作记录；四亿美元周花费的算法没交代
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Wed, 16 Dec 2026 07:06:28 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-16-180623.mp3"
+                 length="13004844"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-16-180623.mp3</guid>
+      <itunes:duration>13:32</itunes:duration>
+      <itunes:summary>判断出自 Harbor 作者的访谈。另聊 Replit 用 Lean 证计费、Gemini Decision 2、Levie 谈 agent 工具、AI 游戏为何无聊。
+
+本期内容
+
+1. Replit 让 Missions 优化自家计费系统（Amjad Masad · X）
+   Lean 证明的是计费公式，重复事件和线上代码得另外保证
+   https://x.com/amasad/status/2132894608556486732
+
+2. Replit 几乎所有工作都在 Replit 里完成（Amjad Masad · X）
+   「几乎所有」没有口径，不如计费那个例子有说服力
+   https://x.com/amasad/status/2132897122131612024
+
+3. Gemini Decision 2：专做判断的模型（Josh Woodward · X）
+   143 毫秒只是中位数，先拿两百条人工判过的数据重测
+   https://x.com/joshwoodward/status/2132967719947633087
+
+4. 工具会为 agent 重做一遍（Aaron Levie · X）
+   先看活儿能不能并行；老工具有数据和权限，没那么容易被推翻
+   https://x.com/levie/status/2133084083085312409
+
+5. vibe code 游戏前先想清两件事（Peter Yang · X）
+   大家卷画面是因为画面好打分，好不好玩 agent 打不了分
+   https://x.com/petergyang/status/2132996647269605812
+
+6. Twitch 前两名直播都在 vibe coding（Thariq · X）
+   有人围观制作过程，不等于做完有人玩
+   https://x.com/trq212/status/2133000468104413515
+
+7. Harbor 怎么验题，以及 eval 该花多少钱（Alex Shaw（Manifest） · 播客）
+   agent 会谎称找到漏洞，要看操作记录；四亿美元周花费的算法没交代
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>打分有漏洞，模型学到的就是钻漏洞</title>
       <description>这个判断来自 Ari 讲 RL 环境的播客，他还反驳了数据墙。另外聊了 Skydive、Gemini agent、Levie 谈壁垒、Claude 小组件。
 
@@ -2657,102 +2737,6 @@
 6. Harmonic 与 AI 数学是否太集中（Vlad Tenev · 播客）
    他回避了人在环里能贡献什么，找数学家合作的建议倒实在
    https://www.youtube.com/@NoPriorsPodcast
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>coding agent 长什么样，是 KV cache 只能追加定的</title>
-      <description>出自 Unsupervised Learning 的 JEV 访谈。另聊 Levie、Rauch 的 subagent、Masad 墨菲世界、配置审计和 Gemini 接 Wallet。
-
-本期内容
-
-1. Levie：工作会变成 coding 的形状（Aaron Levie · X）
-   工作迁就工具的观察成立，领域判断从哪来他没讲
-   https://x.com/levie/status/2121686564078297461
-
-2. Rauch 用 UI SDK 两个 prompt 做界面（Guillermo Rauch · X）
-   prompt 数没意义，复用现成交互行为才稳
-   https://x.com/rauchg/status/2121804295381377342
-
-3. Rauch：聪明模型规划，快模型 subagent 执行（Guillermo Rauch · X）
-   做法不新，麻烦在规划交接给快模型那一步
-   https://x.com/rauchg/status/2121739228698886454
-
-4. Masad：我们进入了墨菲的世界（Amjad Masad · X）
-   调用量放大后小概率故障变日常，回滚和日志得当主功能做
-   https://x.com/amasad/status/2121519931741127144
-
-5. Masad：技术本来就在递归自我改进（Amjad Masad · X）
-   信息量有限，和墨菲那条是同一件事的两面
-   https://x.com/amasad/status/2121549054173757554
-
-6. Fable 5.2 里审计 Claude Code 配置的两个命令（Peter Yang · X）
-   模型换代后老 prompt 会变成噪音，值得定期审
-   https://x.com/petergyang/status/2121649295950762363
-
-7. Gemini 可连接 Google Wallet 做财务分析（Josh Woodward · X）
-   Google 自带真实交易数据，准确率没给
-   https://x.com/joshwoodward/status/2121755282326102417
-
-8. JEV CEO 谈 coding agent 里 KV cache 的暴政（Unsupervised Learning · 播客）
-   subagent 难用、压缩丢信息都来自缓存只能追加
-   https://www.youtube.com/@RedpointAI
-
-9. JEV CEO 反 benchmark：难和稳是两回事（Unsupervised Learning · 播客）
-   批评对手刷榜有立场，但自认图像只做到一成很少见
-   https://www.youtube.com/@RedpointAI
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-155814.mp3"
-                 length="11136566"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-155814.mp3</guid>
-      <itunes:duration>11:35</itunes:duration>
-      <itunes:summary>出自 Unsupervised Learning 的 JEV 访谈。另聊 Levie、Rauch 的 subagent、Masad 墨菲世界、配置审计和 Gemini 接 Wallet。
-
-本期内容
-
-1. Levie：工作会变成 coding 的形状（Aaron Levie · X）
-   工作迁就工具的观察成立，领域判断从哪来他没讲
-   https://x.com/levie/status/2121686564078297461
-
-2. Rauch 用 UI SDK 两个 prompt 做界面（Guillermo Rauch · X）
-   prompt 数没意义，复用现成交互行为才稳
-   https://x.com/rauchg/status/2121804295381377342
-
-3. Rauch：聪明模型规划，快模型 subagent 执行（Guillermo Rauch · X）
-   做法不新，麻烦在规划交接给快模型那一步
-   https://x.com/rauchg/status/2121739228698886454
-
-4. Masad：我们进入了墨菲的世界（Amjad Masad · X）
-   调用量放大后小概率故障变日常，回滚和日志得当主功能做
-   https://x.com/amasad/status/2121519931741127144
-
-5. Masad：技术本来就在递归自我改进（Amjad Masad · X）
-   信息量有限，和墨菲那条是同一件事的两面
-   https://x.com/amasad/status/2121549054173757554
-
-6. Fable 5.2 里审计 Claude Code 配置的两个命令（Peter Yang · X）
-   模型换代后老 prompt 会变成噪音，值得定期审
-   https://x.com/petergyang/status/2121649295950762363
-
-7. Gemini 可连接 Google Wallet 做财务分析（Josh Woodward · X）
-   Google 自带真实交易数据，准确率没给
-   https://x.com/joshwoodward/status/2121755282326102417
-
-8. JEV CEO 谈 coding agent 里 KV cache 的暴政（Unsupervised Learning · 播客）
-   subagent 难用、压缩丢信息都来自缓存只能追加
-   https://www.youtube.com/@RedpointAI
-
-9. JEV CEO 反 benchmark：难和稳是两回事（Unsupervised Learning · 播客）
-   批评对手刷榜有立场，但自认图像只做到一成很少见
-   https://www.youtube.com/@RedpointAI
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
