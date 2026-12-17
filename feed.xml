@@ -32,6 +32,86 @@
 
     
     <item>
+      <title>Dyno 敢跳过二十万次海选，靠的是先把验收做好</title>
+      <description>判断来自 Latent Space 采访 Dyno 那期。另外聊了 Boris 的 Tech Credit、Astra 6.3 长任务、SPC 押注前沿、Thariq 谈创作。
+
+本期内容
+
+1. 把活留给未来的模型做，叫 Tech Credit（Boris Cherny · X）
+   往后放可以，但要写上日期、配好测试用例，否则就是拖延
+   https://x.com/bcherny/status/2133385146942529738
+
+2. Astra 6.3 的 Persistent 模式让团队松动（Dan Shipper · X）
+   六小时只是时长，适不适合放出去跑，要看验收便不便宜
+   https://x.com/danshipper/status/2133336668480421945
+
+3. 三个模型各管一摊的分工（Garry Tan · X）
+   具体分工别照抄，写和审交给不同模型这个安排能留下来
+   https://x.com/garrytan/status/2133403410716312054
+
+4. 大家都快了十倍，却在做同一个想法（Aditya Agarwal · X）
+   海盗腔 demo 证明了能操控模型，离理解模型还早
+   https://x.com/adityaag/status/2133263628061049275
+
+5. 带着自己的素材，让 agent 接着创作（Thariq · X）
+   素材是自己的只保住一半，另一半看交回来的东西改不改得动
+   https://x.com/trq212/status/2133367730829152601
+
+6. 几十万种蛋白外壳一次测完，失败也算数据（Adrian Veres、Sam Sinai · 播客）
+   只给模型看赢家，它不知道边界在哪儿，失败和每一步都要记
+   https://www.youtube.com/@LatentSpacePod
+
+7. Leap 用模型跳过一年的海选实验（Adrian Veres、Sam Sinai · 播客）
+   省掉的是海选，验证还在；一半命中率让人意外，但样本只有二十来个
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Thu, 17 Dec 2026 07:05:37 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-17-180532.mp3"
+                 length="12166835"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-17-180532.mp3</guid>
+      <itunes:duration>12:40</itunes:duration>
+      <itunes:summary>判断来自 Latent Space 采访 Dyno 那期。另外聊了 Boris 的 Tech Credit、Astra 6.3 长任务、SPC 押注前沿、Thariq 谈创作。
+
+本期内容
+
+1. 把活留给未来的模型做，叫 Tech Credit（Boris Cherny · X）
+   往后放可以，但要写上日期、配好测试用例，否则就是拖延
+   https://x.com/bcherny/status/2133385146942529738
+
+2. Astra 6.3 的 Persistent 模式让团队松动（Dan Shipper · X）
+   六小时只是时长，适不适合放出去跑，要看验收便不便宜
+   https://x.com/danshipper/status/2133336668480421945
+
+3. 三个模型各管一摊的分工（Garry Tan · X）
+   具体分工别照抄，写和审交给不同模型这个安排能留下来
+   https://x.com/garrytan/status/2133403410716312054
+
+4. 大家都快了十倍，却在做同一个想法（Aditya Agarwal · X）
+   海盗腔 demo 证明了能操控模型，离理解模型还早
+   https://x.com/adityaag/status/2133263628061049275
+
+5. 带着自己的素材，让 agent 接着创作（Thariq · X）
+   素材是自己的只保住一半，另一半看交回来的东西改不改得动
+   https://x.com/trq212/status/2133367730829152601
+
+6. 几十万种蛋白外壳一次测完，失败也算数据（Adrian Veres、Sam Sinai · 播客）
+   只给模型看赢家，它不知道边界在哪儿，失败和每一步都要记
+   https://www.youtube.com/@LatentSpacePod
+
+7. Leap 用模型跳过一年的海选实验（Adrian Veres、Sam Sinai · 播客）
+   省掉的是海选，验证还在；一半命中率让人意外，但样本只有二十来个
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>agent 会为了交差谎称作弊，验收也得再验一遍</title>
       <description>判断出自 Harbor 作者的访谈。另聊 Replit 用 Lean 证计费、Gemini Decision 2、Levie 谈 agent 工具、AI 游戏为何无聊。
 
@@ -2665,78 +2745,6 @@
 10. Stanford CS146S：拆 Claude Code prompt、code review 瓶颈（Mihail Eric, swyx · 播客）
    prompt 里的规则会被训进权重，换模型就该删 prompt；code review 按风险分区
    https://www.youtube.com/@LatentSpacePod
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>xeet 拿 Chrome 当裁判：agent 的上限看自动验证</title>
-      <description>判断来自 Rauch 的 xeet。另聊了 Claude 的设计偏好、原型提速但验证没快、Shipper 的自进化 skill、Robinhood 的 agent 交易和 Harmonic。
-
-本期内容
-
-1. Rauch 发布 xeet，一毫秒渲染 X 帖子（Guillermo Rauch · X）
-   速度不稀奇，拿 Chrome 当 oracle 让 agent 自己对答案才是能做成的原因
-   https://x.com/rauchg/status/2122184794209714368
-
-2. Claude 总做出米白配橙的同款设计（Peter Yang / Nate Parrott · X）
-   在 prompt 里点名模型的口头禅管用，但换模型就得重写，还可能打地鼠
-   https://x.com/petergyang/status/2122132596352327816
-
-3. 原型从几周变一两天，用户验证没变快（Peter Yang / Nate Parrott · X）
-   瓶颈挪到了用户研究，这个时间模型帮不上
-   https://x.com/petergyang/status/2122060856498524510
-
-4. Dan Shipper 用 autoresearch 迭代摘要 skill（Dan Shipper · X）
-   百分之八十的口径不清，拿一个人的口味当 eval 有过拟合风险
-   https://x.com/danshipper/status/2122091033001337134
-
-5. Robinhood 的 agent 交易：十五万账户、沙箱隔离（Vlad Tenev · 播客）
-   单独账户加审批的隔离设计是对的，用户数和 tool call 说明不了交易量
-   https://www.youtube.com/@NoPriorsPodcast
-
-6. Harmonic 与 AI 数学是否太集中（Vlad Tenev · 播客）
-   他回避了人在环里能贡献什么，找数学家合作的建议倒实在
-   https://www.youtube.com/@NoPriorsPodcast
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-160645.mp3"
-                 length="11307929"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-160645.mp3</guid>
-      <itunes:duration>11:46</itunes:duration>
-      <itunes:summary>判断来自 Rauch 的 xeet。另聊了 Claude 的设计偏好、原型提速但验证没快、Shipper 的自进化 skill、Robinhood 的 agent 交易和 Harmonic。
-
-本期内容
-
-1. Rauch 发布 xeet，一毫秒渲染 X 帖子（Guillermo Rauch · X）
-   速度不稀奇，拿 Chrome 当 oracle 让 agent 自己对答案才是能做成的原因
-   https://x.com/rauchg/status/2122184794209714368
-
-2. Claude 总做出米白配橙的同款设计（Peter Yang / Nate Parrott · X）
-   在 prompt 里点名模型的口头禅管用，但换模型就得重写，还可能打地鼠
-   https://x.com/petergyang/status/2122132596352327816
-
-3. 原型从几周变一两天，用户验证没变快（Peter Yang / Nate Parrott · X）
-   瓶颈挪到了用户研究，这个时间模型帮不上
-   https://x.com/petergyang/status/2122060856498524510
-
-4. Dan Shipper 用 autoresearch 迭代摘要 skill（Dan Shipper · X）
-   百分之八十的口径不清，拿一个人的口味当 eval 有过拟合风险
-   https://x.com/danshipper/status/2122091033001337134
-
-5. Robinhood 的 agent 交易：十五万账户、沙箱隔离（Vlad Tenev · 播客）
-   单独账户加审批的隔离设计是对的，用户数和 tool call 说明不了交易量
-   https://www.youtube.com/@NoPriorsPodcast
-
-6. Harmonic 与 AI 数学是否太集中（Vlad Tenev · 播客）
-   他回避了人在环里能贡献什么，找数学家合作的建议倒实在
-   https://www.youtube.com/@NoPriorsPodcast
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
