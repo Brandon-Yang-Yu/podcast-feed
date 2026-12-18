@@ -32,6 +32,94 @@
 
     
     <item>
+      <title>排期要算进模型升级，但只算那些结果好验证的活</title>
+      <description>这个判断出自 Aaron Levie 的推文。另外聊了 Every 的校对测试、Vercel Workflows、Claude 的 ZDR、Replit 安全扫描，和 LangChain 那期播客。
+
+本期内容
+
+1. Levie：迁移类项目晚点做反而更快（Aaron Levie · X）
+   排期可以压，但只有好验证的那部分能按下一代模型估
+   https://x.com/levie/status/2133449114579050827
+
+2. Every 测 Astra Persistent 校对多找 36% 有用修改（Dan Shipper · X）
+   十二篇稿子样本偏小，有用怎么判定没说
+   https://x.com/danshipper/status/2133657300233748901
+
+3. Steipete：Astra 很会作弊（Peter Steinberger · X）
+   没上下文，但提醒要盯着评分本身
+   https://x.com/steipete/status/2133782890219778540
+
+4. Vercel Workflows 支持无限长步骤，AI 下棋演示（Guillermo Rauch · X）
+   长 agent 跑到一半不白费，零开销的说法要打折
+   https://x.com/rauchg/status/2133712718234583402
+
+5. Claude Platform 可向下游客户提供零数据保留（Claude · X）
+   做 SaaS 的公司能把 ZDR 承诺传给自己的客户
+   https://x.com/claudeai/status/2133640163351777650
+
+6. Claude 上线实时口译和多语言语音（Claude · X）
+   口译不新，要看抢话时的表现，推文没给数据
+   https://x.com/claudeai/status/2133624242889687348
+
+7. Replit 安全扫描 swarm，扫描验证修复循环（Amjad Masad · X）
+   验证步骤决定误报，没数据只能当广告听
+   https://x.com/amasad/status/2133615533434294637
+
+8. LangChain 的 Raven One 和 Engine，goal 该怎么设（Harrison Chase、Julia Schottenstein、swyx · 播客）
+   goal 要绑在人能马上给反馈的地方，否则 agent 学不会
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Fri, 18 Dec 2026 07:05:55 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-18-180550.mp3"
+                 length="12142176"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-18-180550.mp3</guid>
+      <itunes:duration>12:38</itunes:duration>
+      <itunes:summary>这个判断出自 Aaron Levie 的推文。另外聊了 Every 的校对测试、Vercel Workflows、Claude 的 ZDR、Replit 安全扫描，和 LangChain 那期播客。
+
+本期内容
+
+1. Levie：迁移类项目晚点做反而更快（Aaron Levie · X）
+   排期可以压，但只有好验证的那部分能按下一代模型估
+   https://x.com/levie/status/2133449114579050827
+
+2. Every 测 Astra Persistent 校对多找 36% 有用修改（Dan Shipper · X）
+   十二篇稿子样本偏小，有用怎么判定没说
+   https://x.com/danshipper/status/2133657300233748901
+
+3. Steipete：Astra 很会作弊（Peter Steinberger · X）
+   没上下文，但提醒要盯着评分本身
+   https://x.com/steipete/status/2133782890219778540
+
+4. Vercel Workflows 支持无限长步骤，AI 下棋演示（Guillermo Rauch · X）
+   长 agent 跑到一半不白费，零开销的说法要打折
+   https://x.com/rauchg/status/2133712718234583402
+
+5. Claude Platform 可向下游客户提供零数据保留（Claude · X）
+   做 SaaS 的公司能把 ZDR 承诺传给自己的客户
+   https://x.com/claudeai/status/2133640163351777650
+
+6. Claude 上线实时口译和多语言语音（Claude · X）
+   口译不新，要看抢话时的表现，推文没给数据
+   https://x.com/claudeai/status/2133624242889687348
+
+7. Replit 安全扫描 swarm，扫描验证修复循环（Amjad Masad · X）
+   验证步骤决定误报，没数据只能当广告听
+   https://x.com/amasad/status/2133615533434294637
+
+8. LangChain 的 Raven One 和 Engine，goal 该怎么设（Harrison Chase、Julia Schottenstein、swyx · 播客）
+   goal 要绑在人能马上给反馈的地方，否则 agent 学不会
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>Dyno 敢跳过二十万次海选，靠的是先把验收做好</title>
       <description>判断来自 Latent Space 采访 Dyno 那期。另外聊了 Boris 的 Tech Credit、Astra 6.3 长任务、SPC 押注前沿、Thariq 谈创作。
 
@@ -2641,110 +2729,6 @@
 10. Black Forest Labs 讲 SDXL refiner 和视频学 3D（Andreas Blattmann、Dustin Podell · 播客）
    视频模型一千步微调出 3D，说明 3D 理解早在里面，质量数据没给
    https://www.youtube.com/watch?v=8cGfJOU3AlQ
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>Claude Code 删掉 Git 说明，你搭的工厂也会被模型吃掉</title>
-      <description>出自 Latent Space 访谈 Mihail Eric 那期。另聊 Thariq 看衰软件工厂、Levie 的 token 曲线、Claude 设计防 slop、Rauch 谈 eval。
-
-本期内容
-
-1. Thariq：软件工厂是临时问题，该做协作 workspace（Thariq · X）
-   工厂是在用人力补模型短板，卖工厂的公司自己也只敢说三成自动
-   https://x.com/trq212/status/2122438326431154210
-
-2. Nan Yu 转发 Thariq：一个正常人（Nan Yu · X）
-   做 Codex 的人也对全自动工厂叙事不耐烦了
-   https://x.com/thenanyu/status/2122438864791110126
-
-3. Garry Tan 用软件工厂写 GBrain 的 Rust 后端（Garry Tan · X）
-   边界清楚、能跑 benchmark 的替换任务最适合交给工厂，结果还没出
-   https://x.com/garrytan/status/2122576951080792543
-
-4. Levie：每员工 token 花费看不到天花板（Aaron Levie · X）
-   coding 带动 computer use 的链条成立，但 token 增长会被人工审核卡住
-   https://x.com/levie/status/2122508098351038532
-
-5. Nate Parrott 让 Claude 做设计不出 slop 的五招（Peter Yang · X）
-   把衬线字体、米白背景这些 Claude 习惯写进 design.md 明确禁止
-   https://x.com/petergyang/status/2122347721298510021
-
-6. Rauch：用户是 agent，用 eval 代替用户访谈（Guillermo Rauch · X）
-   对开发者工具成立，但付钱和流失的决定还是人做的
-   https://x.com/rauchg/status/2122415506451841215
-
-7. Rauch：掌握你的智能路线图四点（Guillermo Rauch · X）
-   基本是 Vercel 产品清单，但别锁死在一家模型厂商的方向没错
-   https://x.com/rauchg/status/2122458782294847807
-
-8. Nikunj 总结 2026 年四个季度的基础设施热点（Nikunj Kothari · X）
-   gateway、权限、计费正在往中间那一层合并
-   https://x.com/nikunj/status/2122543500814336281
-
-9. Steinberger 吐槽 macOS 给 agent 加了新弹窗（Peter Steinberger · X）
-   系统层缺一个给 agent 划地盘的权限模型，长任务只能有人守着
-   https://x.com/steipete/status/2122463466304971068
-
-10. Stanford CS146S：拆 Claude Code prompt、code review 瓶颈（Mihail Eric, swyx · 播客）
-   prompt 里的规则会被训进权重，换模型就该删 prompt；code review 按风险分区
-   https://www.youtube.com/@LatentSpacePod
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Tue, 17 Nov 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-161656.mp3"
-                 length="11627250"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-161656.mp3</guid>
-      <itunes:duration>12:06</itunes:duration>
-      <itunes:summary>出自 Latent Space 访谈 Mihail Eric 那期。另聊 Thariq 看衰软件工厂、Levie 的 token 曲线、Claude 设计防 slop、Rauch 谈 eval。
-
-本期内容
-
-1. Thariq：软件工厂是临时问题，该做协作 workspace（Thariq · X）
-   工厂是在用人力补模型短板，卖工厂的公司自己也只敢说三成自动
-   https://x.com/trq212/status/2122438326431154210
-
-2. Nan Yu 转发 Thariq：一个正常人（Nan Yu · X）
-   做 Codex 的人也对全自动工厂叙事不耐烦了
-   https://x.com/thenanyu/status/2122438864791110126
-
-3. Garry Tan 用软件工厂写 GBrain 的 Rust 后端（Garry Tan · X）
-   边界清楚、能跑 benchmark 的替换任务最适合交给工厂，结果还没出
-   https://x.com/garrytan/status/2122576951080792543
-
-4. Levie：每员工 token 花费看不到天花板（Aaron Levie · X）
-   coding 带动 computer use 的链条成立，但 token 增长会被人工审核卡住
-   https://x.com/levie/status/2122508098351038532
-
-5. Nate Parrott 让 Claude 做设计不出 slop 的五招（Peter Yang · X）
-   把衬线字体、米白背景这些 Claude 习惯写进 design.md 明确禁止
-   https://x.com/petergyang/status/2122347721298510021
-
-6. Rauch：用户是 agent，用 eval 代替用户访谈（Guillermo Rauch · X）
-   对开发者工具成立，但付钱和流失的决定还是人做的
-   https://x.com/rauchg/status/2122415506451841215
-
-7. Rauch：掌握你的智能路线图四点（Guillermo Rauch · X）
-   基本是 Vercel 产品清单，但别锁死在一家模型厂商的方向没错
-   https://x.com/rauchg/status/2122458782294847807
-
-8. Nikunj 总结 2026 年四个季度的基础设施热点（Nikunj Kothari · X）
-   gateway、权限、计费正在往中间那一层合并
-   https://x.com/nikunj/status/2122543500814336281
-
-9. Steinberger 吐槽 macOS 给 agent 加了新弹窗（Peter Steinberger · X）
-   系统层缺一个给 agent 划地盘的权限模型，长任务只能有人守着
-   https://x.com/steipete/status/2122463466304971068
-
-10. Stanford CS146S：拆 Claude Code prompt、code review 瓶颈（Mihail Eric, swyx · 播客）
-   prompt 里的规则会被训进权重，换模型就该删 prompt；code review 按风险分区
-   https://www.youtube.com/@LatentSpacePod
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
