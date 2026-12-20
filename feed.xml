@@ -32,6 +32,126 @@
 
     
     <item>
+      <title>Aaron Levie：agent 嫁接到旧流程上，模型再强也就两倍</title>
+      <description>判断来自 Levie 的长推。另聊了模型私有之争、AI 做的浏览器游戏、streamer mode、印度见闻，和 Sail CEO 谈算力。
+
+本期内容
+
+1. AI 原生团队和大公司的生产力差距（Aaron Levie · X）
+   嫁接到旧流程的瓶颈在人的环节，模型升级碰不到，差距只会拉大
+   https://x.com/levie/status/2134492217263935788
+
+2. 企业落地 agent 缺人，FDE 的时代（Aaron Levie · X）
+   他卖给企业，要打折听，但 eval 没人维护是真问题
+   https://x.com/levie/status/2134193749857042681
+
+3. 批评只有自己能用的强模型（Dan Shipper · X）
+   分级开放给验证开发者是能落地的方案，双重标准的指责站得住
+   https://x.com/danshipper/status/2134325134206833023
+
+4. pretraining 可能要变便宜（Amjad Masad · X）
+   字里行间的推测，若成立影响很大
+   https://x.com/amasad/status/2134173987920113918
+
+5. 奇点私下发生是坏事（Garry Tan · X）
+   创业生态的人立场一致，利益也一致
+   https://x.com/garrytan/status/2134507027468845080
+
+6. 日月潭屏保变成浏览器多人开放世界（Ryo Lu · X）
+   清单很长，多人同步才是难点，去玩了才知道
+   https://x.com/ryolu_/status/2134499713105920390
+
+7. 好的 vibecoded 游戏都在 Instagram（Thariq · X）
+   不提 AI 的作品比 AI demo 信号更强
+   https://x.com/trq212/status/2134421595569709102
+
+8. 做软件的人比用软件的人多（Zara Zhang · X）
+   人人能做游戏，不代表有人玩
+   https://x.com/zarazhangrui/status/2134316320389026099
+
+9. streamer mode 上线，侧边栏怎么藏（Thariq · X）
+   模型输出不怎么漏，泄露风险在自动生成的对话标题
+   https://x.com/trq212/status/2134383291226787907
+
+10. 印度听众怕用 AI，家长问孩子怎么办（Nikunj Kothari · X）
+   晚饭分享问了 ChatGPT 什么，比空喊保持好奇具体
+   https://x.com/nikunj/status/2134288652058382737
+
+11. Sail 不比每兆瓦收入，改用分散的电（Neil Movva · 播客）
+   inference 能拆开跑，分散的小电站是大实验室看不上的空间
+   https://www.youtube.com/@RedpointAI
+
+12. AI 设计芯片被高估，瓶颈在流片（Neil Movva · 播客）
+   一年验证一次的领域，AI 试错没机会
+   https://www.youtube.com/@RedpointAI
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Sun, 20 Dec 2026 07:05:45 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-20-180541.mp3"
+                 length="12933791"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-20-180541.mp3</guid>
+      <itunes:duration>13:28</itunes:duration>
+      <itunes:summary>判断来自 Levie 的长推。另聊了模型私有之争、AI 做的浏览器游戏、streamer mode、印度见闻，和 Sail CEO 谈算力。
+
+本期内容
+
+1. AI 原生团队和大公司的生产力差距（Aaron Levie · X）
+   嫁接到旧流程的瓶颈在人的环节，模型升级碰不到，差距只会拉大
+   https://x.com/levie/status/2134492217263935788
+
+2. 企业落地 agent 缺人，FDE 的时代（Aaron Levie · X）
+   他卖给企业，要打折听，但 eval 没人维护是真问题
+   https://x.com/levie/status/2134193749857042681
+
+3. 批评只有自己能用的强模型（Dan Shipper · X）
+   分级开放给验证开发者是能落地的方案，双重标准的指责站得住
+   https://x.com/danshipper/status/2134325134206833023
+
+4. pretraining 可能要变便宜（Amjad Masad · X）
+   字里行间的推测，若成立影响很大
+   https://x.com/amasad/status/2134173987920113918
+
+5. 奇点私下发生是坏事（Garry Tan · X）
+   创业生态的人立场一致，利益也一致
+   https://x.com/garrytan/status/2134507027468845080
+
+6. 日月潭屏保变成浏览器多人开放世界（Ryo Lu · X）
+   清单很长，多人同步才是难点，去玩了才知道
+   https://x.com/ryolu_/status/2134499713105920390
+
+7. 好的 vibecoded 游戏都在 Instagram（Thariq · X）
+   不提 AI 的作品比 AI demo 信号更强
+   https://x.com/trq212/status/2134421595569709102
+
+8. 做软件的人比用软件的人多（Zara Zhang · X）
+   人人能做游戏，不代表有人玩
+   https://x.com/zarazhangrui/status/2134316320389026099
+
+9. streamer mode 上线，侧边栏怎么藏（Thariq · X）
+   模型输出不怎么漏，泄露风险在自动生成的对话标题
+   https://x.com/trq212/status/2134383291226787907
+
+10. 印度听众怕用 AI，家长问孩子怎么办（Nikunj Kothari · X）
+   晚饭分享问了 ChatGPT 什么，比空喊保持好奇具体
+   https://x.com/nikunj/status/2134288652058382737
+
+11. Sail 不比每兆瓦收入，改用分散的电（Neil Movva · 播客）
+   inference 能拆开跑，分散的小电站是大实验室看不上的空间
+   https://www.youtube.com/@RedpointAI
+
+12. AI 设计芯片被高估，瓶颈在流片（Neil Movva · 播客）
+   一年验证一次的领域，AI 试错没机会
+   https://www.youtube.com/@RedpointAI
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>单步 99% 准的 agent 跑一千轮，剩下的多半是垃圾</title>
       <description>这个判断出自 Atlassian CEO 在 Latent Space 的访谈。另外聊了 Vercel 六周修十一万漏洞、Peter Yang 的裁员预测、十岁孩子解 P=NP、Gemini 和 ChatGPT 语音更新。
 
@@ -2633,94 +2753,6 @@
 9. Bob McGrew：超级智能绕不开物理世界，Arda 做柔性产线（Bob McGrew · 播客）
    研究产出等于算力乘利用率，自动化研究只能推高利用率；制造业先缺一层 agent 能读写的数据
    https://www.youtube.com/watch?v=_wLzJINt9iQ
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>AI 让写代码变便宜，没让想清楚要什么变便宜</title>
-      <description>判断来自 Thariq 弃用自制工具和 Ivan Zhao 的播客。另外聊了 Rauch 的推理云与 agent 留言板、GPT-6.2 Astra、Genie 4。
-
-本期内容
-
-1. Thariq 弃用自制工具：好软件是一组强主张（Thariq · X）
-   做 Claude Code 的人都卡在需求上，多数人不会自己生成软件
-   https://x.com/trq212/status/2123106370161705127
-
-2. 两天一家推理云，AI Gateway token 月增四成（Guillermo Rauch · X）
-   需求是真的，但零数据留存和合规成本会先筛掉小推理云
-   https://x.com/rauchg/status/2123203741570740504
-
-3. Vercel 发布给 agent 用的留言板 vercel board（Guillermo Rauch · X）
-   agent 通信正在变成单独一层，但几百万 agent 怎么过滤消息没讲
-   https://x.com/rauchg/status/2123237505810178434
-
-4. Replit Missions 能看到 agent 之间怎么对话（Amjad Masad · X）
-   人能读懂 agent 的对话、出事能回溯，比连上多少 agent 更实际
-   https://x.com/amasad/status/2123133509028008331
-
-5. GPT-6.2 Astra 做芯片优化，沟通风格在改（Thibault Sottiaux · X）
-   芯片优化是好测法，但没给数字；承认风格问题的那句信息更多
-   https://x.com/thsottiaux/status/2123175166519992652
-
-6. Project Genie 换上 Genie 4，可边逛边改世界（Google Labs · X）
-   边逛边改是真难点，画廊是在给世界模型找用途
-   https://x.com/GoogleLabs/status/2123118145552749015
-
-7. Gemini 4 Neon 发布（Josh Woodward · X）
-   没有 benchmark 也没有价格，先记名字
-   https://x.com/joshwoodward/status/2123177835254952348
-
-8. Ivan Zhao：界面会变便宜，数据和看板留下来（Ivan Zhao · 播客）
-   多人加多 agent 协作离不开权限和看板，这是 Notion 押的注
-   https://www.youtube.com/watch?v=PGWvMrF4XIA
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Thu, 19 Nov 2026 07:07:04 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-180700.mp3"
-                 length="11343038"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-19-180700.mp3</guid>
-      <itunes:duration>11:48</itunes:duration>
-      <itunes:summary>判断来自 Thariq 弃用自制工具和 Ivan Zhao 的播客。另外聊了 Rauch 的推理云与 agent 留言板、GPT-6.2 Astra、Genie 4。
-
-本期内容
-
-1. Thariq 弃用自制工具：好软件是一组强主张（Thariq · X）
-   做 Claude Code 的人都卡在需求上，多数人不会自己生成软件
-   https://x.com/trq212/status/2123106370161705127
-
-2. 两天一家推理云，AI Gateway token 月增四成（Guillermo Rauch · X）
-   需求是真的，但零数据留存和合规成本会先筛掉小推理云
-   https://x.com/rauchg/status/2123203741570740504
-
-3. Vercel 发布给 agent 用的留言板 vercel board（Guillermo Rauch · X）
-   agent 通信正在变成单独一层，但几百万 agent 怎么过滤消息没讲
-   https://x.com/rauchg/status/2123237505810178434
-
-4. Replit Missions 能看到 agent 之间怎么对话（Amjad Masad · X）
-   人能读懂 agent 的对话、出事能回溯，比连上多少 agent 更实际
-   https://x.com/amasad/status/2123133509028008331
-
-5. GPT-6.2 Astra 做芯片优化，沟通风格在改（Thibault Sottiaux · X）
-   芯片优化是好测法，但没给数字；承认风格问题的那句信息更多
-   https://x.com/thsottiaux/status/2123175166519992652
-
-6. Project Genie 换上 Genie 4，可边逛边改世界（Google Labs · X）
-   边逛边改是真难点，画廊是在给世界模型找用途
-   https://x.com/GoogleLabs/status/2123118145552749015
-
-7. Gemini 4 Neon 发布（Josh Woodward · X）
-   没有 benchmark 也没有价格，先记名字
-   https://x.com/joshwoodward/status/2123177835254952348
-
-8. Ivan Zhao：界面会变便宜，数据和看板留下来（Ivan Zhao · 播客）
-   多人加多 agent 协作离不开权限和看板，这是 Notion 押的注
-   https://www.youtube.com/watch?v=PGWvMrF4XIA
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
