@@ -32,6 +32,126 @@
 
     
     <item>
+      <title>实验室只押编程，写作等能力的空白留给 post-training</title>
+      <description>这个判断来自 Latent Space 对 YC 的 Jared Friedman 的访谈。另外聊了 swyx 评 Sonnet、Alex Albert 的赛车模拟、Thariq 讲最后百分之二十、Levie 和 Peter Yang。
+
+本期内容
+
+1. swyx：Sonnet 成了新的 Haiku（Swyx · X）
+   按任务算成本，Opus 区间里 Sonnet 没有理由存在
+   https://x.com/swyx/status/2135134970553528709
+
+2. Sonnet 5.6 改对一千零四十八处红笔修改（Claude · X）
+   正好是一美元以下那类活，而且是挑过的五次
+   https://x.com/claudeai/status/2135145212263690320
+
+3. Claude Code 用量翻倍到一月三号（Boris Cherny · X）
+   拿额度自己验证 Opus 和 Sonnet 按任务的账
+   https://x.com/bcherny/status/2135104183485501802
+
+4. Opus 5.6 用代码做出雨夜赛车模拟（Alex Albert · X）
+   模型自己补了气流模拟，等于给自己定验收标准
+   https://x.com/alexalbert__/status/2135115179168072052
+
+5. Alex Albert 的长任务提示技巧（Alex Albert · X）
+   明说时间无限，把模型的停止条件往后推
+   https://x.com/alexalbert__/status/2135109377476681749
+
+6. Rauch：漂亮的三维生成是干扰（Guillermo Rauch · X）
+   三维 demo 只证明长任务能跑完，跟日常活关系不大
+   https://x.com/rauchg/status/2135132422383812937
+
+7. Thariq：agent 抢走了最后百分之二十（Thariq · X）
+   工具都在帮你加东西，没有哪个帮你减
+   https://x.com/trq212/status/2135125305446859146
+
+8. Levie：编程会变成大多数工作（Aaron Levie · X）
+   越能改成代码形状的活越早被自动化，RSI 那半句没依据
+   https://x.com/levie/status/2135220766698537062
+
+9. Daybreak 给网络安全防守方上新能力（Thibault Sottiaux · X）
+   方向符合 Levie 的逻辑，但没给细节
+   https://x.com/thsottiaux/status/2135116346262430156
+
+10. Sam Altman 要和密码学社区合作（Sam Altman · X）
+   同上，能力到什么程度没法判断
+   https://x.com/sama/status/2135179055028662577
+
+11. Peter Yang：单干靠纯软件更难赚钱（Peter Yang · X）
+   写软件和抄软件都变便宜了，单干缺的是销售
+   https://x.com/petergyang/status/2135178547841114533
+
+12. YC 变成 AI 原生软件公司，post-training 回归（Jared Friedman · 播客）
+   实验室只优化编程和研究，被放下的能力就是 post-training 的空间；早期公司销售已多过工程
+   https://www.youtube.com/watch?v=Jb9useQG_TE
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Tue, 22 Dec 2026 07:06:48 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-22-180640.mp3"
+                 length="12650414"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-22-180640.mp3</guid>
+      <itunes:duration>13:10</itunes:duration>
+      <itunes:summary>这个判断来自 Latent Space 对 YC 的 Jared Friedman 的访谈。另外聊了 swyx 评 Sonnet、Alex Albert 的赛车模拟、Thariq 讲最后百分之二十、Levie 和 Peter Yang。
+
+本期内容
+
+1. swyx：Sonnet 成了新的 Haiku（Swyx · X）
+   按任务算成本，Opus 区间里 Sonnet 没有理由存在
+   https://x.com/swyx/status/2135134970553528709
+
+2. Sonnet 5.6 改对一千零四十八处红笔修改（Claude · X）
+   正好是一美元以下那类活，而且是挑过的五次
+   https://x.com/claudeai/status/2135145212263690320
+
+3. Claude Code 用量翻倍到一月三号（Boris Cherny · X）
+   拿额度自己验证 Opus 和 Sonnet 按任务的账
+   https://x.com/bcherny/status/2135104183485501802
+
+4. Opus 5.6 用代码做出雨夜赛车模拟（Alex Albert · X）
+   模型自己补了气流模拟，等于给自己定验收标准
+   https://x.com/alexalbert__/status/2135115179168072052
+
+5. Alex Albert 的长任务提示技巧（Alex Albert · X）
+   明说时间无限，把模型的停止条件往后推
+   https://x.com/alexalbert__/status/2135109377476681749
+
+6. Rauch：漂亮的三维生成是干扰（Guillermo Rauch · X）
+   三维 demo 只证明长任务能跑完，跟日常活关系不大
+   https://x.com/rauchg/status/2135132422383812937
+
+7. Thariq：agent 抢走了最后百分之二十（Thariq · X）
+   工具都在帮你加东西，没有哪个帮你减
+   https://x.com/trq212/status/2135125305446859146
+
+8. Levie：编程会变成大多数工作（Aaron Levie · X）
+   越能改成代码形状的活越早被自动化，RSI 那半句没依据
+   https://x.com/levie/status/2135220766698537062
+
+9. Daybreak 给网络安全防守方上新能力（Thibault Sottiaux · X）
+   方向符合 Levie 的逻辑，但没给细节
+   https://x.com/thsottiaux/status/2135116346262430156
+
+10. Sam Altman 要和密码学社区合作（Sam Altman · X）
+   同上，能力到什么程度没法判断
+   https://x.com/sama/status/2135179055028662577
+
+11. Peter Yang：单干靠纯软件更难赚钱（Peter Yang · X）
+   写软件和抄软件都变便宜了，单干缺的是销售
+   https://x.com/petergyang/status/2135178547841114533
+
+12. YC 变成 AI 原生软件公司，post-training 回归（Jared Friedman · 播客）
+   实验室只优化编程和研究，被放下的能力就是 post-training 的空间；早期公司销售已多过工程
+   https://www.youtube.com/watch?v=Jb9useQG_TE
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>AI 能放手到哪一步，看验证有多便宜、多及时</title>
       <description>判断来自 EIM1 失控和 Stanley 谈 AI 创造力。另聊 Duet 怎么主动不烦人、Levie 谈 eval、Turck 劝企业自建模型。
 
@@ -2657,86 +2777,6 @@
 9. Dan Shipper：生成便宜，排序很难（Dan Shipper · 播客）
    pass@400 能中，排序只有六成进前 10%，人的视角在挑选上有用，但没证明岗位都还在
    https://www.youtube.com/watch?v=WstNofgQF5Q
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>Linear：只开 MCP 当数据库，工具会被挤到后台</title>
-      <description>判断出自 Linear COO 的 Latent Space 访谈。另聊了 Levie 谈放手给 agent、AI 黎曼证明、别给客户发 Artifacts、自动外联翻车、Vercel 的 eve。
-
-本期内容
-
-1. Levie：别再告诉 agent 怎么做，给它目标（Aaron Levie · X）
-   给 agent 自由之前，得先有能验证它的东西，高风险行业尤其如此
-   https://x.com/levie/status/2123686350410912145
-
-2. AI 和人类的黎曼猜想证明同时出现（Amjad Masad · X）
-   推文里没有任何证明细节，现在没法判断；优雅度是值得盯的问题
-   https://x.com/amasad/status/2123874539218010491
-
-3. 别把 Claude Artifacts 直接发给客户（Zara Zhang · X）
-   交付物的样子会暴露制作成本，价格就撑不住
-   https://x.com/zarazhangrui/status/2123813583339532321
-
-4. 自动化 agent 邮件在 Slush 现场翻车（Matt Turck · X）
-   agent 把发邮件成本压到零，见面那一下的成本一点没降
-   https://x.com/mattturck/status/2123777488786538982
-
-5. Vercel eve 导购 agent 模板（Guillermo Rauch · X）
-   主要是推自家模板，通道接 iMessage 和 WhatsApp 值得参考
-   https://x.com/rauchg/status/2123879031049449791
-
-6. Vercel 拿到 ISO 42001 认证（Guillermo Rauch · X）
-   能当大客户采购门票，当不了安全保证
-   https://x.com/rauchg/status/2123869175085191298
-
-7. Linear COO 谈 issue tracking 已死和 AI 预算（Cristina Cordova · 播客）
-   过半 issue 由 agent 创建，但 app 用量也在涨；AI 试验预算撑起的 ARR 明年才见分晓
-   https://www.youtube.com/watch?v=x0VSm6IjcDQ
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Sat, 21 Nov 2026 07:08:14 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-21-180810.mp3"
-                 length="11250251"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-21-180810.mp3</guid>
-      <itunes:duration>11:43</itunes:duration>
-      <itunes:summary>判断出自 Linear COO 的 Latent Space 访谈。另聊了 Levie 谈放手给 agent、AI 黎曼证明、别给客户发 Artifacts、自动外联翻车、Vercel 的 eve。
-
-本期内容
-
-1. Levie：别再告诉 agent 怎么做，给它目标（Aaron Levie · X）
-   给 agent 自由之前，得先有能验证它的东西，高风险行业尤其如此
-   https://x.com/levie/status/2123686350410912145
-
-2. AI 和人类的黎曼猜想证明同时出现（Amjad Masad · X）
-   推文里没有任何证明细节，现在没法判断；优雅度是值得盯的问题
-   https://x.com/amasad/status/2123874539218010491
-
-3. 别把 Claude Artifacts 直接发给客户（Zara Zhang · X）
-   交付物的样子会暴露制作成本，价格就撑不住
-   https://x.com/zarazhangrui/status/2123813583339532321
-
-4. 自动化 agent 邮件在 Slush 现场翻车（Matt Turck · X）
-   agent 把发邮件成本压到零，见面那一下的成本一点没降
-   https://x.com/mattturck/status/2123777488786538982
-
-5. Vercel eve 导购 agent 模板（Guillermo Rauch · X）
-   主要是推自家模板，通道接 iMessage 和 WhatsApp 值得参考
-   https://x.com/rauchg/status/2123879031049449791
-
-6. Vercel 拿到 ISO 42001 认证（Guillermo Rauch · X）
-   能当大客户采购门票，当不了安全保证
-   https://x.com/rauchg/status/2123869175085191298
-
-7. Linear COO 谈 issue tracking 已死和 AI 预算（Cristina Cordova · 播客）
-   过半 issue 由 agent 创建，但 app 用量也在涨；AI 试验预算撑起的 ARR 明年才见分晓
-   https://www.youtube.com/watch?v=x0VSm6IjcDQ
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
