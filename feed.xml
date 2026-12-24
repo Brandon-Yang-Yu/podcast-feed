@@ -32,6 +32,86 @@
 
     
     <item>
+      <title>Altman 要给 AI 智力设上限，尺子还没造出来</title>
+      <description>判断出自 Altman 的联邦监管提案。另聊 swyx 拆穿 fast AI、Levie 谈知识管理、Boris 的 Claude 技巧、IRS 重做 app。
+
+本期内容
+
+1. Sam Altman 提议设联邦机构，给前沿 AI 设能力上限（Sam Altman · X）
+   举证责任放在公司头上很有力，但综合智能没有公认的量法，上限暂时没法执行
+   https://x.com/sama/status/2135841878721589325
+
+2. Aaron Levie 回应：前沿监管已不可避免（Aaron Levie · X）
+   开源权重放出去就收不回来，Altman 的五条原则没提这个怎么办
+   https://x.com/levie/status/2135847534958682299
+
+3. swyx 说很多 fast AI 只是小模型（swyx · X）
+   速度主要看每次动用多少参数，测快模型要拿自己做失败过的任务去跑
+   https://x.com/swyx/status/2135818653023256763
+
+4. agent 让企业知识管理的账变了（Aaron Levie · X）
+   人会怀疑过期文档，agent 多半当真，所以先删旧的，再补上决策记录
+   https://x.com/levie/status/2135889424432922678
+
+5. Boris Cherny：拿你觉得太难的事去问 Claude（Boris Cherny · X）
+   把失败的任务存下来，新模型出来就重跑，这就是你自己的 eval
+   https://x.com/bcherny/status/2135821804933611812
+
+6. 用 artifact 和讲解视频看懂代码库（Boris Cherny · X）
+   讲解也是模型写的，看完要挑两条路径去代码里核对
+   https://x.com/bcherny/status/2135821803000156538
+
+7. Sahil Lavingia 用 Claude 重做 IRS 手机 app（Sahil Lavingia · 播客）
+   三个月能成是因为底层接口现成；活干完再去开会，默认选项就变成了上线
+   https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Thu, 24 Dec 2026 07:04:30 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-24-180425.mp3"
+                 length="12919580"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-24-180425.mp3</guid>
+      <itunes:duration>13:27</itunes:duration>
+      <itunes:summary>判断出自 Altman 的联邦监管提案。另聊 swyx 拆穿 fast AI、Levie 谈知识管理、Boris 的 Claude 技巧、IRS 重做 app。
+
+本期内容
+
+1. Sam Altman 提议设联邦机构，给前沿 AI 设能力上限（Sam Altman · X）
+   举证责任放在公司头上很有力，但综合智能没有公认的量法，上限暂时没法执行
+   https://x.com/sama/status/2135841878721589325
+
+2. Aaron Levie 回应：前沿监管已不可避免（Aaron Levie · X）
+   开源权重放出去就收不回来，Altman 的五条原则没提这个怎么办
+   https://x.com/levie/status/2135847534958682299
+
+3. swyx 说很多 fast AI 只是小模型（swyx · X）
+   速度主要看每次动用多少参数，测快模型要拿自己做失败过的任务去跑
+   https://x.com/swyx/status/2135818653023256763
+
+4. agent 让企业知识管理的账变了（Aaron Levie · X）
+   人会怀疑过期文档，agent 多半当真，所以先删旧的，再补上决策记录
+   https://x.com/levie/status/2135889424432922678
+
+5. Boris Cherny：拿你觉得太难的事去问 Claude（Boris Cherny · X）
+   把失败的任务存下来，新模型出来就重跑，这就是你自己的 eval
+   https://x.com/bcherny/status/2135821804933611812
+
+6. 用 artifact 和讲解视频看懂代码库（Boris Cherny · X）
+   讲解也是模型写的，看完要挑两条路径去代码里核对
+   https://x.com/bcherny/status/2135821803000156538
+
+7. Sahil Lavingia 用 Claude 重做 IRS 手机 app（Sahil Lavingia · 播客）
+   三个月能成是因为底层接口现成；活干完再去开会，默认选项就变成了上线
+   https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>实验室只押编程，写作等能力的空白留给 post-training</title>
       <description>这个判断来自 Latent Space 对 YC 的 Jared Friedman 的访谈。另外聊了 swyx 评 Sonnet、Alex Albert 的赛车模拟、Thariq 讲最后百分之二十、Levie 和 Peter Yang。
 
@@ -2681,102 +2761,6 @@
 13. 熬过生存危机的 Nvidia 不会再收着（Aditya Agarwal · X）
    Meta 是亲身经历，Nvidia 这半句没有证据
    https://x.com/adityaag/status/2125112140260638905
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>Claude 四百个答案里有对的，挑出来还得靠人</title>
-      <description>这个判断来自 Dan Shipper 的大会闭幕演讲。另外聊了 Altman 提议用 perplexity 设上限、Rauch 警告隐身模型、Levie 谈 agent 集群、agent 是挑剔客户。
-
-本期内容
-
-1. Sam Altman 提议用 perplexity 给前沿模型设共同上限（Sam Altman · X）
-   换成量能力的尺子是新的，但跨实验室怎么比 perplexity 还没答案
-   https://x.com/sama/status/2124551883130114403
-
-2. Altman 补充：perplexity 讨论可推进 White House Accords（Sam Altman · X）
-   框架有了落点，前提是先有一份公共测试集
-   https://x.com/sama/status/2124558713646428663
-
-3. swyx 转述 OpenAI：0.68-0.7 log-perplexity 区间（Swyx · X）
-   用预训练指标画图，post-training 自然显得是副线
-   https://x.com/swyx/status/2124583459356373052
-
-4. swyx 质疑：按这指标今年进步超过前四年（Swyx · X）
-   监管指标要是跟实际体感对不上，会卡错地方
-   https://x.com/swyx/status/2124590240539259381
-
-5. Rauch 警告免费隐身模型可能外流数据（Guillermo Rauch · X）
-   证据推文里没给，但 coding agent 接匿名模型的风险远大于聊天
-   https://x.com/rauchg/status/2124595496849445079
-
-6. Replit Desktop 与 Windows 合作做安全模型（Amjad Masad · X）
-   是广告，但说明企业客户现在先问安全
-   https://x.com/amasad/status/2124604574606795002
-
-7. Levie：agent 集群需要新的编排和权限架构（Aaron Levie · X）
-   权限和吞吐量是真难点，Box 的立场也要记着
-   https://x.com/levie/status/2124658150771188157
-
-8. 微软 Copilot EVP：agent 是很挑剔的客户（Peter Yang · X）
-   agent 没有品牌惯性，但返回一千条结果的例子站不住
-   https://x.com/petergyang/status/2124669298191090033
-
-9. Dan Shipper：生成便宜，排序很难（Dan Shipper · 播客）
-   pass@400 能中，排序只有六成进前 10%，人的视角在挑选上有用，但没证明岗位都还在
-   https://www.youtube.com/watch?v=WstNofgQF5Q
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Mon, 23 Nov 2026 07:05:44 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-23-180540.mp3"
-                 length="10655495"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-23-180540.mp3</guid>
-      <itunes:duration>11:05</itunes:duration>
-      <itunes:summary>这个判断来自 Dan Shipper 的大会闭幕演讲。另外聊了 Altman 提议用 perplexity 设上限、Rauch 警告隐身模型、Levie 谈 agent 集群、agent 是挑剔客户。
-
-本期内容
-
-1. Sam Altman 提议用 perplexity 给前沿模型设共同上限（Sam Altman · X）
-   换成量能力的尺子是新的，但跨实验室怎么比 perplexity 还没答案
-   https://x.com/sama/status/2124551883130114403
-
-2. Altman 补充：perplexity 讨论可推进 White House Accords（Sam Altman · X）
-   框架有了落点，前提是先有一份公共测试集
-   https://x.com/sama/status/2124558713646428663
-
-3. swyx 转述 OpenAI：0.68-0.7 log-perplexity 区间（Swyx · X）
-   用预训练指标画图，post-training 自然显得是副线
-   https://x.com/swyx/status/2124583459356373052
-
-4. swyx 质疑：按这指标今年进步超过前四年（Swyx · X）
-   监管指标要是跟实际体感对不上，会卡错地方
-   https://x.com/swyx/status/2124590240539259381
-
-5. Rauch 警告免费隐身模型可能外流数据（Guillermo Rauch · X）
-   证据推文里没给，但 coding agent 接匿名模型的风险远大于聊天
-   https://x.com/rauchg/status/2124595496849445079
-
-6. Replit Desktop 与 Windows 合作做安全模型（Amjad Masad · X）
-   是广告，但说明企业客户现在先问安全
-   https://x.com/amasad/status/2124604574606795002
-
-7. Levie：agent 集群需要新的编排和权限架构（Aaron Levie · X）
-   权限和吞吐量是真难点，Box 的立场也要记着
-   https://x.com/levie/status/2124658150771188157
-
-8. 微软 Copilot EVP：agent 是很挑剔的客户（Peter Yang · X）
-   agent 没有品牌惯性，但返回一千条结果的例子站不住
-   https://x.com/petergyang/status/2124669298191090033
-
-9. Dan Shipper：生成便宜，排序很难（Dan Shipper · 播客）
-   pass@400 能中，排序只有六成进前 10%，人的视角在挑选上有用，但没证明岗位都还在
-   https://www.youtube.com/watch?v=WstNofgQF5Q
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
