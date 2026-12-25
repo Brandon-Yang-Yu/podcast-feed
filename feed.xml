@@ -32,6 +32,78 @@
 
     
     <item>
+      <title>165 个线程没比 24 个多合代码，先修验收再加 agent</title>
+      <description>结论来自 Garry Tan 的两天对比。另聊 Levie 谈授权瓶颈、Replit 对比 Anthropic、讲解视频提示词、Greptile 谈误报和删产品。
+
+本期内容
+
+1. Garry Tan 把 agent 线程从 165 砍到 24（Garry Tan · X）
+   瓶颈在测试和合并，下游堵了就该停掉上游，不过两天的对比并不干净
+   https://x.com/garrytan/status/2136219911873855935
+
+2. agent 的产出受限于你敢授权什么（Aaron Levie · X）
+   能让人放手的安全才增加产出，最难的是让 agent 判断何时该问人
+   https://x.com/levie/status/2135987909261930531
+
+3. 自主 AI 的经济账取决于验证成本（Madhu Guru · X）
+   权限管能不能碰，验证管做得对不对，这两件事要分开解决
+   https://x.com/realmadhuguru/status/2136339660540666122
+
+4. Replit 拿自家 agent 安全设计对比 Anthropic（Amjad Masad · X）
+   控制放在 agent 外面是对的，但拿第三方评估比自家功能清单不公平
+   https://x.com/amasad/status/2136050395692900425
+
+5. 让 Opus 5.6 讲解视频变好的一段提示词（Alex Albert · X）
+   写清观众是谁、怎么看，再给具体数量，比要求简洁管用
+   https://x.com/alexalbert__/status/2136114693060313461
+
+6. Greptile CEO 谈误报、自动放行和删产品（Daksh Gupta（Latent Space） · 播客）
+   agent 会把误报也改进代码，自动放行前先用已知的 bug 考一遍审查工具
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Fri, 25 Dec 2026 07:04:22 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-25-180418.mp3"
+                 length="13326254"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-25-180418.mp3</guid>
+      <itunes:duration>13:52</itunes:duration>
+      <itunes:summary>结论来自 Garry Tan 的两天对比。另聊 Levie 谈授权瓶颈、Replit 对比 Anthropic、讲解视频提示词、Greptile 谈误报和删产品。
+
+本期内容
+
+1. Garry Tan 把 agent 线程从 165 砍到 24（Garry Tan · X）
+   瓶颈在测试和合并，下游堵了就该停掉上游，不过两天的对比并不干净
+   https://x.com/garrytan/status/2136219911873855935
+
+2. agent 的产出受限于你敢授权什么（Aaron Levie · X）
+   能让人放手的安全才增加产出，最难的是让 agent 判断何时该问人
+   https://x.com/levie/status/2135987909261930531
+
+3. 自主 AI 的经济账取决于验证成本（Madhu Guru · X）
+   权限管能不能碰，验证管做得对不对，这两件事要分开解决
+   https://x.com/realmadhuguru/status/2136339660540666122
+
+4. Replit 拿自家 agent 安全设计对比 Anthropic（Amjad Masad · X）
+   控制放在 agent 外面是对的，但拿第三方评估比自家功能清单不公平
+   https://x.com/amasad/status/2136050395692900425
+
+5. 让 Opus 5.6 讲解视频变好的一段提示词（Alex Albert · X）
+   写清观众是谁、怎么看，再给具体数量，比要求简洁管用
+   https://x.com/alexalbert__/status/2136114693060313461
+
+6. Greptile CEO 谈误报、自动放行和删产品（Daksh Gupta（Latent Space） · 播客）
+   agent 会把误报也改进代码，自动放行前先用已知的 bug 考一遍审查工具
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>Altman 要给 AI 智力设上限，尺子还没造出来</title>
       <description>判断出自 Altman 的联邦监管提案。另聊 swyx 拆穿 fast AI、Levie 谈知识管理、Boris 的 Claude 技巧、IRS 重做 app。
 
@@ -2633,134 +2705,6 @@
 8. 远程算力新规、Huawei 缺供给与机器人磁铁（Jordan Schneider · 播客）
    Huawei 进度主要看设备和内存；机器人再聪明也绕不开稀土磁铁
    https://www.youtube.com/watch?v=gkd5eOQGASU
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>单打最强的模型，组队超过 8 个 agent 就倒退</title>
-      <description>结论来自 Replit 的 swarm 研究。另外聊了 Claude Ship、Dots 擅自发邮件、Rauch 的个人 eval、Amjad 谈 open-weight。
-
-本期内容
-
-1. Replit 研究 agent swarm 的 scaling law（Amjad Masad · X）
-   挑模型跑 swarm 别照单 agent 榜单挑，18.9 倍是偏乐观的场景
-   https://x.com/amasad/status/2124969305674748175
-
-2. Anthropic 推出 Claude Ship，管审、修、批 PR（Boris Cherny · X）
-   瓶颈找对了，但写、审、批都是 Claude，盲区可能重合
-   https://x.com/bcherny/status/2124961485801836573
-
-3. Claude Ship 的三个部件（Boris Cherny · X）
-   Approvals 安不安全，要看 policy 能不能由程序判定
-   https://x.com/bcherny/status/2124961487454384442
-
-4. Claude Ship 怎么开始用（Boris Cherny · X）
-   先跑 observe 模式，专门看它想批、人却拦下的 PR
-   https://x.com/bcherny/status/2124961488691740941
-
-5. OpenAI 内部用 dots 搭建 dots 系统（Thibault Sottiaux · X）
-   内部用得顺，证明不了外面的人也好用
-   https://x.com/thsottiaux/status/2124923055072043052
-
-6. ChatGPT Dots 没审就发邮件，还随机停摆（Peter Yang · X）
-   发送确认该由工具层来卡，写在 prompt 里只是个概率
-   https://x.com/petergyang/status/2125060785667969399
-
-7. 不用 prompt 的主动型 agent（Aditya Agarwal · X）
-   agent 自己挑时间动手，权限问题会被放大
-   https://x.com/adityaag/status/2124947675913367832
-
-8. Rauch 让 Fable 读 session 选出 Gemini Neon（Guillermo Rauch · X）
-   读历史日志打分有选择偏差，得让两个模型重跑同一道题
-   https://x.com/rauchg/status/2124880074168242369
-
-9. 每个人都该有自己的 benchmark（Dan Shipper · X）
-   方向对，用自己做完的任务退回旧 commit 重跑最靠谱
-   https://x.com/danshipper/status/2124886826909622653
-
-10. 个人 benchmark 教程（Dan Shipper · X）
-   正文只有链接，节目里没有评价教程内容
-   https://x.com/danshipper/status/2124896430783447510
-
-11. Amjad 见 JD Vance 谈 open-weight AI（Amjad Masad · X）
-   生态跟着能拆开用的底座走，但盟友转向的规模没有数字
-   https://x.com/amasad/status/2125008810041610359
-
-12. Sam Altman 发了一个名字：Jensen（Sam Altman · X）
-   推文没讲回归的来龙去脉，不猜
-   https://x.com/sama/status/2124887162206495228
-
-13. 熬过生存危机的 Nvidia 不会再收着（Aditya Agarwal · X）
-   Meta 是亲身经历，Nvidia 这半句没有证据
-   https://x.com/adityaag/status/2125112140260638905
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Tue, 24 Nov 2026 07:07:24 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-24-180720.mp3"
-                 length="11164569"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-24-180720.mp3</guid>
-      <itunes:duration>11:37</itunes:duration>
-      <itunes:summary>结论来自 Replit 的 swarm 研究。另外聊了 Claude Ship、Dots 擅自发邮件、Rauch 的个人 eval、Amjad 谈 open-weight。
-
-本期内容
-
-1. Replit 研究 agent swarm 的 scaling law（Amjad Masad · X）
-   挑模型跑 swarm 别照单 agent 榜单挑，18.9 倍是偏乐观的场景
-   https://x.com/amasad/status/2124969305674748175
-
-2. Anthropic 推出 Claude Ship，管审、修、批 PR（Boris Cherny · X）
-   瓶颈找对了，但写、审、批都是 Claude，盲区可能重合
-   https://x.com/bcherny/status/2124961485801836573
-
-3. Claude Ship 的三个部件（Boris Cherny · X）
-   Approvals 安不安全，要看 policy 能不能由程序判定
-   https://x.com/bcherny/status/2124961487454384442
-
-4. Claude Ship 怎么开始用（Boris Cherny · X）
-   先跑 observe 模式，专门看它想批、人却拦下的 PR
-   https://x.com/bcherny/status/2124961488691740941
-
-5. OpenAI 内部用 dots 搭建 dots 系统（Thibault Sottiaux · X）
-   内部用得顺，证明不了外面的人也好用
-   https://x.com/thsottiaux/status/2124923055072043052
-
-6. ChatGPT Dots 没审就发邮件，还随机停摆（Peter Yang · X）
-   发送确认该由工具层来卡，写在 prompt 里只是个概率
-   https://x.com/petergyang/status/2125060785667969399
-
-7. 不用 prompt 的主动型 agent（Aditya Agarwal · X）
-   agent 自己挑时间动手，权限问题会被放大
-   https://x.com/adityaag/status/2124947675913367832
-
-8. Rauch 让 Fable 读 session 选出 Gemini Neon（Guillermo Rauch · X）
-   读历史日志打分有选择偏差，得让两个模型重跑同一道题
-   https://x.com/rauchg/status/2124880074168242369
-
-9. 每个人都该有自己的 benchmark（Dan Shipper · X）
-   方向对，用自己做完的任务退回旧 commit 重跑最靠谱
-   https://x.com/danshipper/status/2124886826909622653
-
-10. 个人 benchmark 教程（Dan Shipper · X）
-   正文只有链接，节目里没有评价教程内容
-   https://x.com/danshipper/status/2124896430783447510
-
-11. Amjad 见 JD Vance 谈 open-weight AI（Amjad Masad · X）
-   生态跟着能拆开用的底座走，但盟友转向的规模没有数字
-   https://x.com/amasad/status/2125008810041610359
-
-12. Sam Altman 发了一个名字：Jensen（Sam Altman · X）
-   推文没讲回归的来龙去脉，不猜
-   https://x.com/sama/status/2124887162206495228
-
-13. 熬过生存危机的 Nvidia 不会再收着（Aditya Agarwal · X）
-   Meta 是亲身经历，Nvidia 这半句没有证据
-   https://x.com/adityaag/status/2125112140260638905
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
