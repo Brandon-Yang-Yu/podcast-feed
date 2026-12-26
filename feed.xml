@@ -32,6 +32,78 @@
 
     
     <item>
+      <title>模型找漏洞已经很快，大公司补漏洞的流程没跟上</title>
+      <description>判断来自 No Priors 年终那期，同期还讲了 RSI 的定义。另有 Garry Tan 让 agent 自评、Peter Yang 谈验收和少开项目、Rauch 看自动驾驶。
+
+本期内容
+
+1. Garry Tan 让 agent swarm 给自己打分（Garry Tan · X）
+   分数可以扔掉，要看它列的毛病能不能对上真实的运行记录
+   https://x.com/garrytan/status/2136540370943246390
+
+2. Peter Yang：验证和定义「做完」最重要（Peter Yang · X）
+   验收标准要写成 agent 自己能跑出结果的东西，别让它又出题又答题
+   https://x.com/petergyang/status/2136628100087882236
+
+3. Peter Yang 的新年计划：只打磨少数项目（Peter Yang · X）
+   一次性项目适合练手，长期养的项目才会逼你写文档、补测试
+   https://x.com/petergyang/status/2136690975393407070
+
+4. Rauch 圣诞节在旧金山看到的自动驾驶比例（Guillermo Rauch · X）
+   节日里私家车少，这个比例推断不了平时的占有率
+   https://x.com/rauchg/status/2136559869088117084
+
+5. No Priors：找漏洞快了，补漏洞成了瓶颈（Sarah 和 Elad（No Priors） · 播客）
+   找漏洞可以并行，补漏洞要改线上系统，补得越慢越不能拆纵深防御
+   https://www.youtube.com/watch?v=mWmSEsssR9Y
+
+6. No Priors：满足四条才算 RSI（Sarah 和 Elad（No Priors） · 播客）
+   九成代码由 AI 写证明不了 RSI，要看每轮是不是更省、更快、更准、可重复
+   https://www.youtube.com/watch?v=mWmSEsssR9Y
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Sat, 26 Dec 2026 07:04:41 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-26-180438.mp3"
+                 length="11677823"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-26-180438.mp3</guid>
+      <itunes:duration>12:09</itunes:duration>
+      <itunes:summary>判断来自 No Priors 年终那期，同期还讲了 RSI 的定义。另有 Garry Tan 让 agent 自评、Peter Yang 谈验收和少开项目、Rauch 看自动驾驶。
+
+本期内容
+
+1. Garry Tan 让 agent swarm 给自己打分（Garry Tan · X）
+   分数可以扔掉，要看它列的毛病能不能对上真实的运行记录
+   https://x.com/garrytan/status/2136540370943246390
+
+2. Peter Yang：验证和定义「做完」最重要（Peter Yang · X）
+   验收标准要写成 agent 自己能跑出结果的东西，别让它又出题又答题
+   https://x.com/petergyang/status/2136628100087882236
+
+3. Peter Yang 的新年计划：只打磨少数项目（Peter Yang · X）
+   一次性项目适合练手，长期养的项目才会逼你写文档、补测试
+   https://x.com/petergyang/status/2136690975393407070
+
+4. Rauch 圣诞节在旧金山看到的自动驾驶比例（Guillermo Rauch · X）
+   节日里私家车少，这个比例推断不了平时的占有率
+   https://x.com/rauchg/status/2136559869088117084
+
+5. No Priors：找漏洞快了，补漏洞成了瓶颈（Sarah 和 Elad（No Priors） · 播客）
+   找漏洞可以并行，补漏洞要改线上系统，补得越慢越不能拆纵深防御
+   https://www.youtube.com/watch?v=mWmSEsssR9Y
+
+6. No Priors：满足四条才算 RSI（Sarah 和 Elad（No Priors） · 播客）
+   九成代码由 AI 写证明不了 RSI，要看每轮是不是更省、更快、更准、可重复
+   https://www.youtube.com/watch?v=mWmSEsssR9Y
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>165 个线程没比 24 个多合代码，先修验收再加 agent</title>
       <description>结论来自 Garry Tan 的两天对比。另聊 Levie 谈授权瓶颈、Replit 对比 Anthropic、讲解视频提示词、Greptile 谈误报和删产品。
 
@@ -2617,94 +2689,6 @@
 8. Noam Brown 的扑克 bot 评测与博弈论转向（Noam Brown · 播客）
    模型会死磕不用修的数值，缺的是判断方向的能力
    https://www.youtube.com/watch?v=tRaFbDFBl_A
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>团队产出差十倍，先看活堆在谁的桌上</title>
-      <description>判断来自 Levie 那条。还聊了 MCP 自带 skills、Amjad 谈 token 与开源、Jensen 预测翻车、芯片管制和机器人磁铁。
-
-本期内容
-
-1. MCP server 可以自带 skills 发布（Boris Cherny · X）
-   让最懂工具的厂商写用法很实用，但第三方指令进 agent 是新的注入口子
-   https://x.com/bcherny/status/2125292098165612585
-
-2. 同一家公司里团队产出能差十倍（Aaron Levie · X）
-   agent 没人能替你上；快的组交得再多，审核跟不上公司整体就没快
-   https://x.com/levie/status/2125442246543814686
-
-3. token 需求按台阶跳，中间有滞后（Amjad Masad · X）
-   台阶形状对，但没有时间轴，没法照着排产能
-   https://x.com/amasad/status/2125287538911072753
-
-4. 周末同时跑四十二个 agent（Peter Yang · X）
-   agent 数量说明不了什么，开工前先让它问清楚方案更有用
-   https://x.com/petergyang/status/2125246815884984398
-
-5. 业务流程能改多少有天然刹车（Garry Tan · X）
-   个人学得快，公司改得慢
-   https://x.com/garrytan/status/2125247972158193792
-
-6. 美国可能有最强模型却输掉全球竞争（Amjad Masad · X）
-   断供担心成立，但从用模型推到买芯片这一步没给证据
-   https://x.com/amasad/status/2125353849057853876
-
-7. Jensen 事件里自信和正确没什么关系（Madhu Guru · X）
-   别听语气，听有没有能对账的数字和时间
-   https://x.com/realmadhuguru/status/2125355549202194801
-
-8. 远程算力新规、Huawei 缺供给与机器人磁铁（Jordan Schneider · 播客）
-   Huawei 进度主要看设备和内存；机器人再聪明也绕不开稀土磁铁
-   https://www.youtube.com/watch?v=gkd5eOQGASU
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Wed, 25 Nov 2026 07:08:03 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-25-180754.mp3"
-                 length="12310613"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-25-180754.mp3</guid>
-      <itunes:duration>12:49</itunes:duration>
-      <itunes:summary>判断来自 Levie 那条。还聊了 MCP 自带 skills、Amjad 谈 token 与开源、Jensen 预测翻车、芯片管制和机器人磁铁。
-
-本期内容
-
-1. MCP server 可以自带 skills 发布（Boris Cherny · X）
-   让最懂工具的厂商写用法很实用，但第三方指令进 agent 是新的注入口子
-   https://x.com/bcherny/status/2125292098165612585
-
-2. 同一家公司里团队产出能差十倍（Aaron Levie · X）
-   agent 没人能替你上；快的组交得再多，审核跟不上公司整体就没快
-   https://x.com/levie/status/2125442246543814686
-
-3. token 需求按台阶跳，中间有滞后（Amjad Masad · X）
-   台阶形状对，但没有时间轴，没法照着排产能
-   https://x.com/amasad/status/2125287538911072753
-
-4. 周末同时跑四十二个 agent（Peter Yang · X）
-   agent 数量说明不了什么，开工前先让它问清楚方案更有用
-   https://x.com/petergyang/status/2125246815884984398
-
-5. 业务流程能改多少有天然刹车（Garry Tan · X）
-   个人学得快，公司改得慢
-   https://x.com/garrytan/status/2125247972158193792
-
-6. 美国可能有最强模型却输掉全球竞争（Amjad Masad · X）
-   断供担心成立，但从用模型推到买芯片这一步没给证据
-   https://x.com/amasad/status/2125353849057853876
-
-7. Jensen 事件里自信和正确没什么关系（Madhu Guru · X）
-   别听语气，听有没有能对账的数字和时间
-   https://x.com/realmadhuguru/status/2125355549202194801
-
-8. 远程算力新规、Huawei 缺供给与机器人磁铁（Jordan Schneider · 播客）
-   Huawei 进度主要看设备和内存；机器人再聪明也绕不开稀土磁铁
-   https://www.youtube.com/watch?v=gkd5eOQGASU
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
