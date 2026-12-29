@@ -32,6 +32,110 @@
 
     
     <item>
+      <title>AI 能替你试多少次，看你验证一次要花多少钱</title>
+      <description>这个判断来自 Stanley 谈 AI 创造力和 Levie 谈交付瓶颈。另外聊了 Anthropic 的信任争议、给 Dot 打电话派活、熊本熊免费授权。
+
+本期内容
+
+1. 写代码变最快，规划和交付成了瓶颈（Aaron Levie · X）
+   review 的人数没变，交付这头更硬，先给改动分级再配回滚
+   https://x.com/levie/status/2137792466636152922
+
+2. Anthropic 丢了开发者的信任（Peter Yang · X）
+   光有态度没用，改动要提前说，默认值别悄悄动
+   https://x.com/petergyang/status/2137716606306504907
+
+3. Anthropic 两年间的风评变化（swyx · X）
+   反应过度和自己犯错可以同时成立，开发者换工具太容易
+   https://x.com/swyx/status/2137692204474978510
+
+4. 新一代 Big Tech 既监视你又收钱（Amjad Masad · X）
+   没点名也没细节，自己去查传了什么、留多久、拿不拿去训练
+   https://x.com/amasad/status/2137584473013453165
+
+5. 拿间谍软件开玩笑，顺便预告 reset（Thibault Sottiaux · X）
+   五万赞证明不了谁家更干净
+   https://x.com/thsottiaux/status/2137685978311720999
+
+6. 边散步边给 Dot 打电话，聊完派活（Thariq · X）
+   聊完再开工的顺序是对的，动手前先让它念一遍任务清单
+   https://x.com/trq212/status/2137611137617400167
+
+7. 喜欢 dot 用 honestly 开头讲真话（Nan Yu · X）
+   OpenAI 员工的夸奖，听的时候留个心眼
+   https://x.com/thenanyu/status/2137764718588936513
+
+8. 浏览器里兼容 iOS 的 runtime（Thariq · X）
+   agent 改完能马上看到画面，但先当预览用，真机测试省不掉
+   https://x.com/trq212/status/2137766204886409402
+
+9. 熊本熊免费授权，商品卖了约 110 亿美元（Peter Yang · X）
+   先想好要换回什么再免费，只有一份代码的产品学不来
+   https://x.com/petergyang/status/2137685989682475266
+
+10. AI 创造力的效率问题和 creative paradox（Kenneth Stanley · 播客）
+   验证便宜的领域可以靠算力硬试，验证贵的领域得先会挑点子
+   https://www.youtube.com/@DataDrivenNYC/videos
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Tue, 29 Dec 2026 07:05:48 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-29-180543.mp3"
+                 length="12737350"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-29-180543.mp3</guid>
+      <itunes:duration>13:16</itunes:duration>
+      <itunes:summary>这个判断来自 Stanley 谈 AI 创造力和 Levie 谈交付瓶颈。另外聊了 Anthropic 的信任争议、给 Dot 打电话派活、熊本熊免费授权。
+
+本期内容
+
+1. 写代码变最快，规划和交付成了瓶颈（Aaron Levie · X）
+   review 的人数没变，交付这头更硬，先给改动分级再配回滚
+   https://x.com/levie/status/2137792466636152922
+
+2. Anthropic 丢了开发者的信任（Peter Yang · X）
+   光有态度没用，改动要提前说，默认值别悄悄动
+   https://x.com/petergyang/status/2137716606306504907
+
+3. Anthropic 两年间的风评变化（swyx · X）
+   反应过度和自己犯错可以同时成立，开发者换工具太容易
+   https://x.com/swyx/status/2137692204474978510
+
+4. 新一代 Big Tech 既监视你又收钱（Amjad Masad · X）
+   没点名也没细节，自己去查传了什么、留多久、拿不拿去训练
+   https://x.com/amasad/status/2137584473013453165
+
+5. 拿间谍软件开玩笑，顺便预告 reset（Thibault Sottiaux · X）
+   五万赞证明不了谁家更干净
+   https://x.com/thsottiaux/status/2137685978311720999
+
+6. 边散步边给 Dot 打电话，聊完派活（Thariq · X）
+   聊完再开工的顺序是对的，动手前先让它念一遍任务清单
+   https://x.com/trq212/status/2137611137617400167
+
+7. 喜欢 dot 用 honestly 开头讲真话（Nan Yu · X）
+   OpenAI 员工的夸奖，听的时候留个心眼
+   https://x.com/thenanyu/status/2137764718588936513
+
+8. 浏览器里兼容 iOS 的 runtime（Thariq · X）
+   agent 改完能马上看到画面，但先当预览用，真机测试省不掉
+   https://x.com/trq212/status/2137766204886409402
+
+9. 熊本熊免费授权，商品卖了约 110 亿美元（Peter Yang · X）
+   先想好要换回什么再免费，只有一份代码的产品学不来
+   https://x.com/petergyang/status/2137685989682475266
+
+10. AI 创造力的效率问题和 creative paradox（Kenneth Stanley · 播客）
+   验证便宜的领域可以靠算力硬试，验证贵的领域得先会挑点子
+   https://www.youtube.com/@DataDrivenNYC/videos
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>Agent 脚手架半年就过期，拆哪块让 eval 说了算</title>
       <description>判断出自 Levie 的推文。另聊 HN 单机扛七千万访问、Peter Yang 谈并行和 AI 游戏、Sail CEO 算电力账、拆 Cerebras。
 
@@ -2601,78 +2705,6 @@
 7. Clay 的 Jeff Barg：成本分层、模型路由和 agent trace（Jeff Barg · 播客）
    几千美元能给全世界公司打分；推理年花一千万美元以上才值得做 post-training；模型还看不懂自己的 trace
    https://www.youtube.com/watch?v=qjPcaZf_plo
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>训练任务和 eval 只差几步，G2i 的数据生意做不完</title>
-      <description>判断来自 Latent Space 对 G2i CEO 的访谈。另聊了 Thariq 的模型属性表、转卖算力充 ARR、Levie 谈 AI 扩散、Ryo Lu 的长文。
-
-本期内容
-
-1. Thariq：模型该像 RPG 属性表一样打分（Thariq · X）
-   方向对，但每一格怎么测还没人解决，他自己也在征集 eval
-   https://x.com/trq212/status/2126386932989210714
-
-2. 创业公司转卖算力，算进 ARR（Nikunj Kothari · X）
-   零毛利收入让 ARR 失真，看收入先问构成和毛利
-   https://x.com/nikunj/status/2126326428522442812
-
-3. AI 扩散卡在初始用例和工作流改造（Aaron Levie · X）
-   系统活有解，改工作流最慢，FDE 机会也是 Box 自己的生意
-   https://x.com/levie/status/2126389098227376238
-
-4. 有了 agent，感恩节能多干很多事（Matt Turck · X）
-   账算得太顺，忽略了 Levie 说的落地门槛
-   https://x.com/mattturck/status/2126477464947892367
-
-5. Ryo Lu 长文：这场竞赛并非不可避免（Ryo Lu · X）
-   把责任落回具体决策者很有力，克隆羊的类比忽略了商业激励
-   https://x.com/ryolu_/status/2126382660780167304
-
-6. G2i 谈 AI 训练数据市场（Gabe Greenberg · 播客）
-   训练任务要刚好比模型难几步，现成数据多数可以卖给多家实验室
-   https://www.youtube.com/@LatentSpacePod
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Sat, 28 Nov 2026 07:08:55 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-28-180851.mp3"
-                 length="12239560"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-28-180851.mp3</guid>
-      <itunes:duration>12:44</itunes:duration>
-      <itunes:summary>判断来自 Latent Space 对 G2i CEO 的访谈。另聊了 Thariq 的模型属性表、转卖算力充 ARR、Levie 谈 AI 扩散、Ryo Lu 的长文。
-
-本期内容
-
-1. Thariq：模型该像 RPG 属性表一样打分（Thariq · X）
-   方向对，但每一格怎么测还没人解决，他自己也在征集 eval
-   https://x.com/trq212/status/2126386932989210714
-
-2. 创业公司转卖算力，算进 ARR（Nikunj Kothari · X）
-   零毛利收入让 ARR 失真，看收入先问构成和毛利
-   https://x.com/nikunj/status/2126326428522442812
-
-3. AI 扩散卡在初始用例和工作流改造（Aaron Levie · X）
-   系统活有解，改工作流最慢，FDE 机会也是 Box 自己的生意
-   https://x.com/levie/status/2126389098227376238
-
-4. 有了 agent，感恩节能多干很多事（Matt Turck · X）
-   账算得太顺，忽略了 Levie 说的落地门槛
-   https://x.com/mattturck/status/2126477464947892367
-
-5. Ryo Lu 长文：这场竞赛并非不可避免（Ryo Lu · X）
-   把责任落回具体决策者很有力，克隆羊的类比忽略了商业激励
-   https://x.com/ryolu_/status/2126382660780167304
-
-6. G2i 谈 AI 训练数据市场（Gabe Greenberg · 播客）
-   训练任务要刚好比模型难几步，现成数据多数可以卖给多家实验室
-   https://www.youtube.com/@LatentSpacePod
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
