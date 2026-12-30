@@ -32,6 +32,86 @@
 
     
     <item>
+      <title>语音 agent 还靠 GPT-4.1，因为新模型太慢</title>
+      <description>判断出自 Latent Space 对谈 Kwindla。另聊 Swyx 骂 compacting、Rauch 谈专家和 Gentoo、Garry Tan 谈创业。
+
+本期内容
+
+1. Swyx：挡住输入的 compacting 该消失了（Swyx · X）
+   压缩没理由让人干等，但把实时当成 AGI 的充分条件站不住
+   https://x.com/swyx/status/2138042198377803999
+
+2. Rauch：惊艳的 AI 成果都出自资深工程师（Guillermo Rauch · X）
+   清单有筛选偏差，但能挑出多少毛病，决定了 AI 能帮你做到多好
+   https://x.com/rauchg/status/2138007487752372594
+
+3. Garry Tan：AI 会让创业者变多（Garry Tan · X）
+   做出来的门槛低了，让别人掏钱那一段他没提
+   https://x.com/garrytan/status/2138039505995419876
+
+4. Garry Tan：不同意 AI 会让创始人过时（Garry Tan · X）
+   创始人变多和成功的公司变多是两个数，他只论证了第一个
+   https://x.com/garrytan/status/2138036358736392320
+
+5. Rauch：个人计算进入 Gentoo 式时代（Guillermo Rauch · X）
+   agent 能接下编译排错的苦活，但只有一个人用的软件，漏洞没人替你发现
+   https://x.com/rauchg/status/2138091180613398757
+
+6. 生产环境的语音 agent 为什么还在用 GPT-4.1（Kwindla Hultman Kramer · 播客）
+   后来的模型更聪明却没有更快，而它二月就要停止服务，该测替代品了
+   https://www.youtube.com/@LatentSpacePod
+
+7. 语音系统怎么搭：永远别堵住对话循环（Kwindla Hultman Kramer · 播客）
+   接下来两三年，拼起来的多模型系统比端到端更好查错，也更稳
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</description>
+      <pubDate>Wed, 30 Dec 2026 07:02:59 GMT</pubDate>
+      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-30-180257.mp3"
+                 length="4893092"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-12-30-180257.mp3</guid>
+      <itunes:duration>5:05</itunes:duration>
+      <itunes:summary>判断出自 Latent Space 对谈 Kwindla。另聊 Swyx 骂 compacting、Rauch 谈专家和 Gentoo、Garry Tan 谈创业。
+
+本期内容
+
+1. Swyx：挡住输入的 compacting 该消失了（Swyx · X）
+   压缩没理由让人干等，但把实时当成 AGI 的充分条件站不住
+   https://x.com/swyx/status/2138042198377803999
+
+2. Rauch：惊艳的 AI 成果都出自资深工程师（Guillermo Rauch · X）
+   清单有筛选偏差，但能挑出多少毛病，决定了 AI 能帮你做到多好
+   https://x.com/rauchg/status/2138007487752372594
+
+3. Garry Tan：AI 会让创业者变多（Garry Tan · X）
+   做出来的门槛低了，让别人掏钱那一段他没提
+   https://x.com/garrytan/status/2138039505995419876
+
+4. Garry Tan：不同意 AI 会让创始人过时（Garry Tan · X）
+   创始人变多和成功的公司变多是两个数，他只论证了第一个
+   https://x.com/garrytan/status/2138036358736392320
+
+5. Rauch：个人计算进入 Gentoo 式时代（Guillermo Rauch · X）
+   agent 能接下编译排错的苦活，但只有一个人用的软件，漏洞没人替你发现
+   https://x.com/rauchg/status/2138091180613398757
+
+6. 生产环境的语音 agent 为什么还在用 GPT-4.1（Kwindla Hultman Kramer · 播客）
+   后来的模型更聪明却没有更快，而它二月就要停止服务，该测替代品了
+   https://www.youtube.com/@LatentSpacePod
+
+7. 语音系统怎么搭：永远别堵住对话循环（Kwindla Hultman Kramer · 播客）
+   接下来两三年，拼起来的多模型系统比端到端更好查错，也更稳
+   https://www.youtube.com/@LatentSpacePod
+
+—
+内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
+脚本由 AI 生成，音频为语音合成。</itunes:summary>
+    </item>
+    
+    <item>
       <title>AI 能替你试多少次，看你验证一次要花多少钱</title>
       <description>这个判断来自 Stanley 谈 AI 创造力和 Levie 谈交付瓶颈。另外聊了 Anthropic 的信任争议、给 Dot 打电话派活、熊本熊免费授权。
 
@@ -2625,86 +2705,6 @@
 6. Arda 用 agent 把重配自动化产线压到七天（Bob McGrew · 播客）
    机械臂精度早就够了，卡住的是重设产线的工程时间，九十分钟的数要打折
    https://www.youtube.com/watch?v=_wLzJINt9iQ
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</itunes:summary>
-    </item>
-    
-    <item>
-      <title>Clay 的 Jeff Barg：模型还看不懂自己的 agent trace</title>
-      <description>这个判断来自 Latent Space 采访 Clay head of AI 那期。另外聊了 Thariq 说 AI 容错空间小一百倍、Peter Yang 问软件新商业模式、swyx 谈改版设计、Levie 谈 AI 加速研究。
-
-本期内容
-
-1. Thariq：我们给 AI 的容错空间比人小一百倍（Thariq · X）
-   确认框只是把锅转给用户，越看结果的任务越难让人放手
-   https://x.com/trq212/status/2126714525894533192
-
-2. Thariq：模型要在每件事上都强得多才能接手整份工作（Thariq · X）
-   只要有一个环节要人兜底，这份工作就还是人的
-   https://x.com/trq212/status/2126714527873991069
-
-3. Peter Yang 问一人公司的软件新商业模式（Peter Yang · X）
-   痛点是真的，开源加托管不新，能剩下的是别人复制不了的数据和服务
-   https://x.com/petergyang/status/2126744236087468258
-
-4. Peter Yang：GPT 6.2 偷懒，退回 6.1（Peter Yang · X）
-   没给测试细节，但退回旧版本这个动作有分量
-   https://x.com/petergyang/status/2126748772466298885
-
-5. swyx：图像模型更适合在已有 UI 上出改版（swyx · X）
-   固定成本的说法成立，但图变回前端代码那一步还是贵
-   https://x.com/swyx/status/2126892227586863557
-
-6. Aaron Levie 谈 Situational Awareness 与 AI 加速研究（Aaron Levie · X）
-   跑实验的加速是真的，代码的进步速度不能直接外推到法律金融
-   https://x.com/levie/status/2126799282208710821
-
-7. Clay 的 Jeff Barg：成本分层、模型路由和 agent trace（Jeff Barg · 播客）
-   几千美元能给全世界公司打分；推理年花一千万美元以上才值得做 post-training；模型还看不懂自己的 trace
-   https://www.youtube.com/watch?v=qjPcaZf_plo
-
-—
-内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
-脚本由 AI 生成，音频为语音合成。</description>
-      <pubDate>Sun, 29 Nov 2026 07:06:09 GMT</pubDate>
-      <enclosure url="https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-29-180604.mp3"
-                 length="9605582"
-                 type="audio/mpeg"/>
-      <guid isPermaLink="false">https://brandon-yang-yu.github.io/podcast-feed/episodes/2026-11-29-180604.mp3</guid>
-      <itunes:duration>10:00</itunes:duration>
-      <itunes:summary>这个判断来自 Latent Space 采访 Clay head of AI 那期。另外聊了 Thariq 说 AI 容错空间小一百倍、Peter Yang 问软件新商业模式、swyx 谈改版设计、Levie 谈 AI 加速研究。
-
-本期内容
-
-1. Thariq：我们给 AI 的容错空间比人小一百倍（Thariq · X）
-   确认框只是把锅转给用户，越看结果的任务越难让人放手
-   https://x.com/trq212/status/2126714525894533192
-
-2. Thariq：模型要在每件事上都强得多才能接手整份工作（Thariq · X）
-   只要有一个环节要人兜底，这份工作就还是人的
-   https://x.com/trq212/status/2126714527873991069
-
-3. Peter Yang 问一人公司的软件新商业模式（Peter Yang · X）
-   痛点是真的，开源加托管不新，能剩下的是别人复制不了的数据和服务
-   https://x.com/petergyang/status/2126744236087468258
-
-4. Peter Yang：GPT 6.2 偷懒，退回 6.1（Peter Yang · X）
-   没给测试细节，但退回旧版本这个动作有分量
-   https://x.com/petergyang/status/2126748772466298885
-
-5. swyx：图像模型更适合在已有 UI 上出改版（swyx · X）
-   固定成本的说法成立，但图变回前端代码那一步还是贵
-   https://x.com/swyx/status/2126892227586863557
-
-6. Aaron Levie 谈 Situational Awareness 与 AI 加速研究（Aaron Levie · X）
-   跑实验的加速是真的，代码的进步速度不能直接外推到法律金融
-   https://x.com/levie/status/2126799282208710821
-
-7. Clay 的 Jeff Barg：成本分层、模型路由和 agent trace（Jeff Barg · 播客）
-   几千美元能给全世界公司打分；推理年花一千万美元以上才值得做 post-training；模型还看不懂自己的 trace
-   https://www.youtube.com/watch?v=qjPcaZf_plo
 
 —
 内容来自 Follow Builders 精选的 AI builder、播客和官方博客。
